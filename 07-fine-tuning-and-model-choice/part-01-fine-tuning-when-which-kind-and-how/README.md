@@ -24,7 +24,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_a_lora_config_with_peft.py` | A LoRA Config with PEFT | after `pip install peft transformers` |
 | `code/02_a_tiny_chat_dataset.py` | A Tiny Chat Dataset | after `pip install datasets` |
-| `code/03_sft_with_assistant_only_loss.py` | SFT with Assistant-Only Loss | after `pip install trl` |
+| `code/03_sft_with_assistant_only_loss.py` | SFT with Assistant-Only Loss | no: a fragment of the slide, see the note |
 | `code/04_lab_see_which_tokens_get_graded.py` | See Which Tokens Get Graded | yes |
 
 ## Follow-along lab
@@ -124,3 +124,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Compute full fine-tuning memory for a 3B model
 - [ ] Rerun the lab with two assistant turns
 - [ ] Explain reward hacking and how to detect it
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** OpenAI stopped taking new self-serve fine-tuning jobs on 15 December 2026. The choice between prompting, retrieval and fine-tuning is the same, but check which providers still offer training before you plan on it. Open-weight models can still be tuned with the methods in this module. Source: [1](https://developers.openai.com/api/docs/deprecations).

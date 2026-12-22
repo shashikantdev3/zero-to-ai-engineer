@@ -24,13 +24,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_precision_and_recall_in_code.py` | Precision and Recall in Code | yes |
-| `code/02_f1_and_f_beta_in_code.py` | F1 and F-beta in Code | yes |
+| `code/01_precision_and_recall_in_code.py` | Precision and Recall in Code | after `pip install numpy scikit-learn` |
+| `code/02_f1_and_f_beta_in_code.py` | F1 and F-beta in Code | after `pip install numpy scikit-learn` |
 | `code/03_lab_precision_recall_f1_by_hand.py` | Precision, Recall, F1 by Hand | yes |
-| `code/04_roc_auc_needs_scores.py` | ROC-AUC Needs Scores | yes |
-| `code/05_average_precision_in_code.py` | Average Precision in Code | yes |
-| `code/06_a_cost_function_for_thresholds.py` | A Cost Function for Thresholds | yes |
-| `code/07_tuning_the_threshold_by_cost.py` | Tuning the Threshold by Cost | yes |
+| `code/04_roc_auc_needs_scores.py` | ROC-AUC Needs Scores | after `pip install numpy scikit-learn` |
+| `code/05_average_precision_in_code.py` | Average Precision in Code | after `pip install numpy scikit-learn` |
+| `code/06_a_cost_function_for_thresholds.py` | A Cost Function for Thresholds | after `pip install numpy scikit-learn` |
+| `code/07_tuning_the_threshold_by_cost.py` | Tuning the Threshold by Cost | after `pip install numpy scikit-learn` |
 
 ## Follow-along lab
 

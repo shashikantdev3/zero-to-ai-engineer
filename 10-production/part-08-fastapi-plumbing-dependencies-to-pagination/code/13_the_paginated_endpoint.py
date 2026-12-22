@@ -3,7 +3,7 @@ Slide: The paginated endpoint
 Run: python 13_the_paginated_endpoint.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 12_router_and_data_stand_ins.py so this file runs on its own ---
 from fastapi import APIRouter, FastAPI
 

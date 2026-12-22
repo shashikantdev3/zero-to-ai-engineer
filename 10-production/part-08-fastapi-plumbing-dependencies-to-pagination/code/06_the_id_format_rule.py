@@ -3,7 +3,7 @@ Slide: The ID format rule
 Run: python 06_the_id_format_rule.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 import re
 import uuid
 from fastapi import FastAPI, Request

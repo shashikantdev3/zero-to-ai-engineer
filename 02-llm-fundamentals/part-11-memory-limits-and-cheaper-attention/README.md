@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_one_flop_per_byte.py` | One flop per byte | yes |
 | `code/02_lab_batching_raises_intensity.py` | Batching raises intensity | yes |
 | `code/03_cache_size_per_token_compared.py` | Cache size per token, compared | yes |
-| `code/04_a_sliding_window_mask_is_a_band.py` | A sliding-window mask is a band | yes |
+| `code/04_a_sliding_window_mask_is_a_band.py` | A sliding-window mask is a band | after `pip install numpy` |
 
 ## Follow-along lab
 

@@ -23,8 +23,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_validator_part_one_allowlists.py` | Validator part one: allowlists | after `pip install sqlglot` |
-| `code/02_validator_part_two_one_select.py` | Validator part two: one SELECT | yes |
-| `code/03_validator_part_three_tables_and_limit.py` | Validator part three: tables and limit | yes |
+| `code/02_validator_part_two_one_select.py` | Validator part two: one SELECT | no: a fragment of the slide, see the note |
+| `code/03_validator_part_three_tables_and_limit.py` | Validator part three: tables and limit | no: a fragment of the slide, see the note |
 | `code/04_lab_same_rows_different_sql.py` | Same rows, different SQL | yes |
 | `code/05_any_depth_in_plain_postgres.py` | Any depth in plain Postgres | yes |
 | `code/06_the_recursive_step_and_cycle_guard.py` | The recursive step and cycle guard | yes |
@@ -138,3 +138,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Define three business terms precisely
 - [ ] Rerun the lab with another equivalent query
 - [ ] Find one unknown-depth question, or none
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The SQL validator in the video compares function names. In current sqlglot, AND, OR and DATE_TRUNC would all be refused, and a query that asks for 5 rows would get 1,000. The code here compares classes and keeps the smaller limit. Source: [1](https://sqlglot.com/sqlglot/expressions.html).

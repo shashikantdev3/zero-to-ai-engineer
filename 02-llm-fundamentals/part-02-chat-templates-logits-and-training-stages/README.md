@@ -22,8 +22,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_see_the_real_role_markers.py` | See the Real Role Markers | yes |
-| `code/02_from_token_ids_to_logits.py` | From Token IDs to Logits | yes |
+| `code/01_see_the_real_role_markers.py` | See the Real Role Markers | after `pip install transformers` |
+| `code/02_from_token_ids_to_logits.py` | From Token IDs to Logits | after `pip install numpy` |
 | `code/03_label_confidence_simulated.py` | Label Confidence, Simulated | yes |
 | `code/04_lab_break_softmax_then_fix_it.py` | Break Softmax, Then Fix It | yes |
 

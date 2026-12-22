@@ -20,7 +20,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_normalise_and_normalise_code.py` | normalise and normalise_code | yes |
 | `code/02_lab_watch_a_lookalike_hyphen_match.py` | Watch a lookalike hyphen match | yes |
-| `code/03_chunk_route_blocks_by_type.py` | chunk: route blocks by type | yes |
+| `code/03_chunk_route_blocks_by_type.py` | chunk: route blocks by type | no: a fragment of the slide, see the note |
 | `code/04_pack_a_running_length_count.py` | pack: a running length count | yes |
 | `code/05_split_table_repeat_the_header.py` | split_table: repeat the header | yes |
 | `code/06_split_para_sentences_then_hard.py` | split_para: sentences, then hard | yes |

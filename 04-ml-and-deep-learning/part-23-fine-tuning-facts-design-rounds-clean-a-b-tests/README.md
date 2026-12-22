@@ -25,7 +25,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_lab_hash_users_into_variants.py` | Hash users into variants | yes |
-| `code/02_simulating_peeking_on_a_a_tests.py` | Simulating peeking on A/A tests | yes |
+| `code/02_simulating_peeking_on_a_a_tests.py` | Simulating peeking on A/A tests | after `pip install numpy scipy` |
 
 ## Follow-along lab
 

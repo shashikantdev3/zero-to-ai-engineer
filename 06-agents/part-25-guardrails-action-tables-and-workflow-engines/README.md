@@ -21,13 +21,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_check_is_just_a_function.py` | A check is just a function | yes |
-| `code/02_wrapping_the_model_call.py` | Wrapping the model call | yes |
+| `code/02_wrapping_the_model_call.py` | Wrapping the model call | no: a fragment of the slide, see the note |
 | `code/03_errors_and_the_fingerprint.py` | Errors and the fingerprint | yes |
-| `code/04_one_step_of_the_engine.py` | One step of the engine | yes |
-| `code/05_the_loop_with_two_guards.py` | The loop with two guards | yes |
-| `code/06_test_a_loop_that_ends.py` | Test: a loop that ends | yes |
-| `code/07_test_a_cycle_with_no_progress.py` | Test: a cycle with no progress | yes |
-| `code/08_tests_step_cap_and_unknown_node.py` | Tests: step cap and unknown node | yes |
+| `code/04_one_step_of_the_engine.py` | One step of the engine | no: a fragment of the slide, see the note |
+| `code/05_the_loop_with_two_guards.py` | The loop with two guards | no: a fragment of the slide, see the note |
+| `code/06_test_a_loop_that_ends.py` | Test: a loop that ends | no: a fragment of the slide, see the note |
+| `code/07_test_a_cycle_with_no_progress.py` | Test: a cycle with no progress | no: a fragment of the slide, see the note |
+| `code/08_tests_step_cap_and_unknown_node.py` | Tests: step cap and unknown node | no: a fragment of the slide, see the note |
 | `code/09_lab_spot_the_repeating_fingerprint.py` | Spot the repeating fingerprint | yes |
 
 ## Follow-along lab

@@ -26,7 +26,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_running_one_case_k_times.py` | Running one case k times | yes |
 | `code/03_the_unbiased_pass_k_estimator.py` | The unbiased pass@k estimator | yes |
 | `code/04_a_wilson_interval_in_code.py` | A Wilson interval in code | yes |
-| `code/05_mcnemar_on_paired_results.py` | McNemar on paired results | yes |
+| `code/05_mcnemar_on_paired_results.py` | McNemar on paired results | after `pip install scipy` |
 | `code/06_the_regression_diff_in_code.py` | The regression diff in code | yes |
 | `code/07_lab_average_up_release_down.py` | Average up, release down | yes |
 

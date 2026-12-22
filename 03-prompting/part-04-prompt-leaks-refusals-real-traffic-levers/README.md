@@ -23,8 +23,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_cheap_test_for_prompt_files.py` | A Cheap Test for Prompt Files | yes |
-| `code/02_a_status_field_for_refusal.py` | A Status Field for Refusal | yes |
-| `code/03_five_runs_mean_and_worst.py` | Five Runs, Mean and Worst | no: NameError, see the note in the file |
+| `code/02_a_status_field_for_refusal.py` | A Status Field for Refusal | after `pip install pydantic` |
+| `code/03_five_runs_mean_and_worst.py` | Five Runs, Mean and Worst | no: a fragment of the slide, see the note |
 | `code/04_lab_see_variance_hide_a_failure.py` | See Variance Hide a Failure | yes |
 
 ## Follow-along lab
@@ -128,3 +128,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Add a not found status to a schema
 - [ ] Run one case five times, note the worst
 - [ ] Write the seven levers from memory
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 21 December 2026.** The OWASP numbers in the video are from the 2025 edition. In the 2026 edition, system prompt leakage is part of LLM08, Hidden Context Exposure, and vector and embedding weaknesses moved to LLM09. Name the edition when you quote a number. Source: [1](https://genai.owasp.org/top-10-for-llm-applications-2026/).

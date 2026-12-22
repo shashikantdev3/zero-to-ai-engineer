@@ -24,12 +24,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_an_srm_check_with_scipy.py` | An SRM Check With SciPy | yes |
+| `code/01_an_srm_check_with_scipy.py` | An SRM Check With SciPy | after `pip install scipy` |
 | `code/02_lab_same_ratio_different_verdict.py` | Same Ratio, Different Verdict | yes |
-| `code/03_allocation_share_per_day.py` | Allocation Share per Day | yes |
-| `code/04_correcting_many_p_values.py` | Correcting Many p-values | yes |
+| `code/03_allocation_share_per_day.py` | Allocation Share per Day | after `pip install pandas` |
+| `code/04_correcting_many_p_values.py` | Correcting Many p-values | after `pip install statsmodels` |
 | `code/05_team_draft_taking_a_pick.py` | Team Draft: Taking a Pick | yes |
-| `code/06_team_draft_building_the_list.py` | Team Draft: Building the List | yes |
+| `code/06_team_draft_building_the_list.py` | Team Draft: Building the List | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

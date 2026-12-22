@@ -125,3 +125,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Draw a three-shard fan-out with one replica
 - [ ] List the upstream checklist in order
 - [ ] Size memory for your own vector count
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** Microsoft now uses the name Foundry IQ for Azure AI Search. The ideas in this lesson are the same: an index, partitions, replicas, hybrid search and a semantic ranker. Source: [1](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq).

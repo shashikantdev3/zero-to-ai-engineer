@@ -3,7 +3,7 @@ Slide: The route that uses them
 Run: python 07_the_route_that_uses_them.py
 """
 # Needs: pip install fastapi pydantic
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 06_the_request_and_response_models.py so this file runs on its own ---
 from fastapi import Depends, FastAPI, Query
 from pydantic import BaseModel, Field

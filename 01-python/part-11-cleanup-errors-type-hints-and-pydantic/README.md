@@ -28,13 +28,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_suppress_and_exitstack.py` | suppress and ExitStack | yes |
 | `code/03_lab_safe_versus_leaky_cleanup.py` | Safe Versus Leaky Cleanup | yes |
 | `code/04_a_small_error_hierarchy.py` | A Small Error Hierarchy | yes |
-| `code/05_raise_from_else_and_finally.py` | raise from, else and finally | yes |
+| `code/05_raise_from_else_and_finally.py` | raise from, else and finally | no: a fragment of the slide, see the note |
 | `code/06_literal_typeddict_and_generics.py` | Literal, TypedDict and Generics | yes |
-| `code/07_declaring_the_ticket_model.py` | Declaring the Ticket Model | yes |
-| `code/08_a_custom_field_rule.py` | A Custom Field Rule | yes |
-| `code/09_validate_dump_or_collect_errors.py` | Validate, Dump, or Collect Errors | yes |
+| `code/07_declaring_the_ticket_model.py` | Declaring the Ticket Model | after `pip install pydantic` |
+| `code/08_a_custom_field_rule.py` | A Custom Field Rule | after `pip install pydantic` |
+| `code/09_validate_dump_or_collect_errors.py` | Validate, Dump, or Collect Errors | after `pip install pydantic` |
 | `code/10_enter_cleans_up_its_own_mess.py` | Enter Cleans Up Its Own Mess | yes |
-| `code/11_commit_roll_back_always_release.py` | Commit, Roll Back, Always Release | yes |
+| `code/11_commit_roll_back_always_release.py` | Commit, Roll Back, Always Release | no: a fragment of the slide, see the note |
 | `code/12_a_rollback_that_cannot_mask.py` | A Rollback That Cannot Mask | yes |
 
 ## Follow-along lab

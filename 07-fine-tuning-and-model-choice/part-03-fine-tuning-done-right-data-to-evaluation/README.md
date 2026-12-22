@@ -142,3 +142,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Rerun the lab with your own losses
 - [ ] Sketch a two-column eval report
 - [ ] Rehearse: which baseline, which set, frozen when
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** OpenAI stopped taking new self-serve fine-tuning jobs on 15 December 2026. The choice between prompting, retrieval and fine-tuning is the same, but check which providers still offer training before you plan on it. Open-weight models can still be tuned with the methods in this module. Source: [1](https://developers.openai.com/api/docs/deprecations).

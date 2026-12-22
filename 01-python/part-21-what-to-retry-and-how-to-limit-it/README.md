@@ -18,12 +18,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_sorting_the_errors.py` | Sorting the errors | yes |
-| `code/02_classifying_an_exception.py` | Classifying an exception | yes |
-| `code/03_the_final_decision.py` | The final decision | yes |
+| `code/01_sorting_the_errors.py` | Sorting the errors | after `pip install httpx` |
+| `code/02_classifying_an_exception.py` | Classifying an exception | no: a fragment of the slide, see the note |
+| `code/03_the_final_decision.py` | The final decision | no: a fragment of the slide, see the note |
 | `code/04_lab_classify_codes_count_attempts.py` | Classify codes, count attempts | yes |
 | `code/05_retry_budget_the_window.py` | Retry budget: the window | yes |
-| `code/06_retry_budget_may_we_retry.py` | Retry budget: may we retry? | yes |
+| `code/06_retry_budget_may_we_retry.py` | Retry budget: may we retry? | no: a fragment of the slide, see the note |
 | `code/07_circuit_breaker_its_state.py` | Circuit breaker: its state | yes |
 | `code/08_breaker_may_we_call.py` | Breaker: may we call? | yes |
 | `code/09_breaker_recording_results.py` | Breaker: recording results | yes |

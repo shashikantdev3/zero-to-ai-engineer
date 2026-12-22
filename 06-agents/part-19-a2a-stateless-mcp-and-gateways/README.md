@@ -121,3 +121,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Sort three integrations: MCP or A2A
 - [ ] Record the latest MCP revision date
 - [ ] Rerun the sizing lab with new numbers
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** The video is careful about the stateless design and asks you to check it. It is confirmed: the 2026-07-28 revision of MCP is stateless and removed the session header. Long-running tasks, called experimental in the video, moved out of the core into an extension. Hosts may still use older revisions. Source: [1](https://modelcontextprotocol.io/specification/2026-07-28/changelog).

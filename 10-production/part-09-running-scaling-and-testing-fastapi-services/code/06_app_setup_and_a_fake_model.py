@@ -3,7 +3,7 @@ Slide: App setup and a fake model
 Run: python 06_app_setup_and_a_fake_model.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 import json
 from fastapi import FastAPI, Depends
 from fastapi.responses import JSONResponse

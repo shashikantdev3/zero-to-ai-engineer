@@ -22,10 +22,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_top_k_router_in_numpy.py` | A top-k router in NumPy | yes |
+| `code/01_a_top_k_router_in_numpy.py` | A top-k router in NumPy | after `pip install numpy` |
 | `code/02_shapes_to_say_in_the_interview.py` | Shapes to say in the interview | yes |
-| `code/03_projections_and_head_reshapes.py` | Projections and head reshapes | yes |
-| `code/04_scores_mask_and_softmax.py` | Scores, mask, and softmax | yes |
+| `code/03_projections_and_head_reshapes.py` | Projections and head reshapes | no: a fragment of the slide, see the note |
+| `code/04_scores_mask_and_softmax.py` | Scores, mask, and softmax | after `pip install numpy` |
 | `code/05_lab_watch_the_shapes_move.py` | Watch the shapes move | yes |
 
 ## Follow-along lab

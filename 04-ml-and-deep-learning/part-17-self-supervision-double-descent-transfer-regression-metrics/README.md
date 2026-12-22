@@ -23,8 +23,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_next_token_labels_for_free.py` | Next-Token Labels for Free | yes |
-| `code/02_freeze_then_add_a_probe.py` | Freeze, Then Add a Probe | yes |
-| `code/03_regression_metrics_in_scikit_learn.py` | Regression Metrics in scikit-learn | yes |
+| `code/02_freeze_then_add_a_probe.py` | Freeze, Then Add a Probe | after `pip install torch` |
+| `code/03_regression_metrics_in_scikit_learn.py` | Regression Metrics in scikit-learn | after `pip install numpy scikit-learn` |
 | `code/04_lab_metrics_by_hand_one_big_miss.py` | Metrics by Hand, One Big Miss | yes |
 
 ## Follow-along lab

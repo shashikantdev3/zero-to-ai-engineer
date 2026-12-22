@@ -24,11 +24,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_error_rates_per_group.py` | Error rates per group | yes |
+| `code/01_error_rates_per_group.py` | Error rates per group | after `pip install pandas scikit-learn` |
 | `code/02_lab_does_postcode_leak_the_group.py` | Does postcode leak the group? | yes |
-| `code/03_set_up_a_suspect_feature.py` | Set up a suspect feature | yes |
-| `code/04_ablate_and_re_evaluate.py` | Ablate and re-evaluate | yes |
-| `code/05_shapes_stated_before_the_maths.py` | Shapes stated before the maths | yes |
+| `code/03_set_up_a_suspect_feature.py` | Set up a suspect feature | after `pip install numpy scikit-learn` |
+| `code/04_ablate_and_re_evaluate.py` | Ablate and re-evaluate | after `pip install numpy scikit-learn` |
+| `code/05_shapes_stated_before_the_maths.py` | Shapes stated before the maths | after `pip install numpy` |
 
 ## Follow-along lab
 

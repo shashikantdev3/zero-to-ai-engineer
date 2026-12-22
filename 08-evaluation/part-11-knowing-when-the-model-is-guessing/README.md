@@ -26,7 +26,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_majority_vote_and_agreement_score.py` | Majority Vote and Agreement Score | yes |
 | `code/03_measuring_refusal_both_ways.py` | Measuring Refusal Both Ways | yes |
 | `code/04_tiers_and_explicit_lists.py` | Tiers and Explicit Lists | yes |
-| `code/05_the_default_deny_router.py` | The Default-Deny Router | yes |
+| `code/05_the_default_deny_router.py` | The Default-Deny Router | no: a fragment of the slide, see the note |
 | `code/06_lab_lab_test_the_router.py` | Lab: Test the Router | yes |
 | `code/07_rubric_outside_attacks_ready.py` | Rubric Outside, Attacks Ready | yes |
 | `code/08_building_the_fenced_prompt.py` | Building the Fenced Prompt | yes |

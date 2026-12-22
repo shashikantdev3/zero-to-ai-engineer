@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_sample_orders_and_a_refund_cap.py` | Sample orders and a refund cap | yes |
-| `code/02_the_refund_tool_checks_first.py` | The refund tool checks first | yes |
+| `code/02_the_refund_tool_checks_first.py` | The refund tool checks first | no: a fragment of the slide, see the note |
 | `code/03_trying_three_model_proposals.py` | Trying three model proposals | yes |
 | `code/04_lab_lab_the_model_proposes_code_decides.py` | Lab: the model proposes, code decides | yes |
 | `code/05_a_fence_for_retrieved_text.py` | A fence for retrieved text | yes |

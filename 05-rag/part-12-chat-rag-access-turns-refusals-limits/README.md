@@ -24,7 +24,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_page_security_when_acls_go_stale.py` | Page security when ACLs go stale | yes |
 | `code/02_tiny_stand_ins_for_a_chat_turn.py` | Tiny stand-ins for a chat turn | yes |
-| `code/03_one_chat_turn_retrieved_fresh.py` | One chat turn, retrieved fresh | yes |
+| `code/03_one_chat_turn_retrieved_fresh.py` | One chat turn, retrieved fresh | no: a fragment of the slide, see the note |
 | `code/04_a_refusal_template_and_two_rates.py` | A refusal template and two rates | yes |
 | `code/05_lab_find_the_guessing_behind_a_rate.py` | Find the guessing behind a rate | yes |
 

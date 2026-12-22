@@ -24,15 +24,15 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_top_k_with_argpartition.py` | top_k with argpartition | yes |
-| `code/02_prf_with_zero_division_guards.py` | prf with zero-division guards | yes |
-| `code/03_a_sigmoid_that_never_overflows.py` | A sigmoid that never overflows | yes |
+| `code/01_top_k_with_argpartition.py` | top_k with argpartition | after `pip install numpy` |
+| `code/02_prf_with_zero_division_guards.py` | prf with zero-division guards | after `pip install numpy` |
+| `code/03_a_sigmoid_that_never_overflows.py` | A sigmoid that never overflows | after `pip install numpy` |
 | `code/04_lab_break_and_fix_a_sigmoid.py` | Break and fix a sigmoid | yes |
-| `code/05_one_epoch_of_mini_batch_sgd.py` | One epoch of mini-batch SGD | yes |
-| `code/06_validation_loss_and_sample_data.py` | Validation loss and sample data | yes |
-| `code/07_early_stopping_keeps_the_best.py` | Early stopping keeps the best | yes |
-| `code/08_linear_regression_by_gradient_descent.py` | Linear regression by gradient descent | yes |
-| `code/09_computing_the_safe_learning_rate.py` | Computing the safe learning rate | yes |
+| `code/05_one_epoch_of_mini_batch_sgd.py` | One epoch of mini-batch SGD | after `pip install numpy` |
+| `code/06_validation_loss_and_sample_data.py` | Validation loss and sample data | after `pip install numpy` |
+| `code/07_early_stopping_keeps_the_best.py` | Early stopping keeps the best | no: a fragment of the slide, see the note |
+| `code/08_linear_regression_by_gradient_descent.py` | Linear regression by gradient descent | after `pip install numpy` |
+| `code/09_computing_the_safe_learning_rate.py` | Computing the safe learning rate | after `pip install numpy` |
 
 ## Follow-along lab
 

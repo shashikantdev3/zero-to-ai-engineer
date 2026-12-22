@@ -2,8 +2,9 @@
 Slide: Validator part one: allowlists
 Run: python 01_validator_part_one_allowlists.py
 """
+# Corrected after the video. The part README says what changed and why.
 # Needs: pip install sqlglot
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 import sqlglot
 from sqlglot import exp
 
@@ -13,5 +14,7 @@ from sqlglot import exp
 # Run with: SET statement_timeout = '5s';
 VIEWS = {("reporting", "v_leave_requests"),
          ("reporting", "v_headcount")}
-FUNCS = {"COUNT", "SUM", "AVG", "MIN", "MAX",
-         "COALESCE", "CAST", "DATE_TRUNC"}
+FUNCS = (exp.Count, exp.Sum, exp.Avg,
+         exp.Min, exp.Max, exp.Coalesce,
+         exp.Cast, exp.TimestampTrunc,
+         exp.Connector)  # AND, OR

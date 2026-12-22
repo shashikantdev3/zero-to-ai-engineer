@@ -2,6 +2,8 @@
 Slide: Same key on every retry
 Run: python 03_same_key_on_every_retry.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (attempt, retry),
+# so its functions stop with NameError when you call them on their own.
 import time
 
 async def create_ticket(client, payload, key):

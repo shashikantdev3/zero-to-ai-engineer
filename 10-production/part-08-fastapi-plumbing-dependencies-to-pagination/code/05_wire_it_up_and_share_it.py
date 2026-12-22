@@ -3,7 +3,7 @@ Slide: Wire it up and share it
 Run: python 05_wire_it_up_and_share_it.py
 """
 # Needs: pip install fastapi httpx
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 04_the_lifespan_function.py so this file runs on its own ---
 from contextlib import asynccontextmanager
 import httpx

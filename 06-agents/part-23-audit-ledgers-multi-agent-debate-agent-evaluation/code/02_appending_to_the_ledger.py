@@ -2,6 +2,8 @@
 Slide: Appending to the ledger
 Run: python 02_appending_to_the_ledger.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (GENESIS, _digest),
+# so its functions stop with NameError when you call them on their own.
 def append(ledger, record):
     prev = GENESIS
     if ledger:

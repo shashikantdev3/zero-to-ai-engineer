@@ -123,3 +123,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Run the cost function with your numbers.
 - [ ] Answer the rapid fire questions from memory.
 - [ ] Write an erasure check for vectors and caches.
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 21 December 2026.** The OWASP numbers in the video are from the 2025 edition. In the 2026 edition, system prompt leakage is part of LLM08, Hidden Context Exposure, and vector and embedding weaknesses moved to LLM09. Name the edition when you quote a number. Source: [1](https://genai.owasp.org/top-10-for-llm-applications-2026/).

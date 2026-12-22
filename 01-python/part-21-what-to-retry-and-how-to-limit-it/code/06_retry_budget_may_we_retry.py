@@ -2,6 +2,8 @@
 Slide: Retry budget: may we retry?
 Run: python 06_retry_budget_may_we_retry.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (MIN_RETRIES, RATIO, requests, retries, ...),
+# so its functions stop with NameError when you call them on their own.
 def can_retry() -> bool:
     now = time.monotonic()
     trim(now)

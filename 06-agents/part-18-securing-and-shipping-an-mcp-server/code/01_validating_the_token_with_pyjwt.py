@@ -2,7 +2,7 @@
 Slide: Validating the token with PyJWT
 Run: python 01_validating_the_token_with_pyjwt.py
 """
-# Needs: pip install jwt
+# Needs: pip install PyJWT   (the import name is jwt, but the package is PyJWT)
 import jwt  # PyJWT
 
 # Use the audience and issuer really issued

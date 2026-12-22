@@ -28,7 +28,7 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | `code/02_compile_run_read_the_history.py` | Compile, run, read the history | after `pip install langgraph` |
 | `code/03_lab_crash_resume_pay_only_once.py` | Crash, resume, pay only once | yes |
 | `code/04_a_node_that_asks_a_human.py` | A node that asks a human | after `pip install langgraph` |
-| `code/05_pause_then_resume_the_thread.py` | Pause, then resume the thread | after `pip install langgraph` |
+| `code/05_pause_then_resume_the_thread.py` | Pause, then resume the thread | no: a fragment of the slide, see the note |
 | `code/06_a_graph_to_reuse_as_a_node.py` | A graph to reuse as a node | after `pip install langgraph` |
 | `code/07_plug_it_in_stream_updates.py` | Plug it in, stream updates | after `pip install langgraph` |
 | `code/08_define_a_crewai_agent.py` | Define a CrewAI agent | after `pip install crewai` |

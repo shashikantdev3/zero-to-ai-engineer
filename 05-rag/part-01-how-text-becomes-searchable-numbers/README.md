@@ -28,8 +28,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_record_the_model_on_every_vector.py` | Record the Model on Every Vector | yes |
 | `code/03_query_side_with_a_prefix.py` | Query Side With a Prefix | after `pip install sentence-transformers` |
 | `code/04_passage_side_in_batches.py` | Passage Side in Batches | after `pip install sentence-transformers` |
-| `code/05_cosine_similarity_in_numpy.py` | Cosine Similarity in NumPy | yes |
-| `code/06_truncate_then_re_normalise.py` | Truncate, Then Re-normalise | yes |
+| `code/05_cosine_similarity_in_numpy.py` | Cosine Similarity in NumPy | after `pip install numpy` |
+| `code/06_truncate_then_re_normalise.py` | Truncate, Then Re-normalise | after `pip install numpy` |
 | `code/07_lab_watch_length_change_the_winner.py` | Watch Length Change the Winner | yes |
 
 ## Follow-along lab

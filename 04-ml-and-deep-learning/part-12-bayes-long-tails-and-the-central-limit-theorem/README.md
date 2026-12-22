@@ -23,11 +23,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_the_posterior_in_code.py` | The posterior in code | yes |
-| `code/02_naive_bayes_versus_logistic_regression.py` | Naive Bayes versus logistic regression | yes |
-| `code/03_skewed_latency_mean_versus_median.py` | Skewed latency, mean versus median | yes |
+| `code/02_naive_bayes_versus_logistic_regression.py` | Naive Bayes versus logistic regression | after `pip install scikit-learn` |
+| `code/03_skewed_latency_mean_versus_median.py` | Skewed latency, mean versus median | after `pip install numpy` |
 | `code/04_lab_mean_versus_percentiles_by_hand.py` | Mean versus percentiles, by hand | yes |
-| `code/05_averaging_skewed_data.py` | Averaging skewed data | yes |
-| `code/06_bootstrapping_a_p99.py` | Bootstrapping a p99 | yes |
+| `code/05_averaging_skewed_data.py` | Averaging skewed data | after `pip install numpy` |
+| `code/06_bootstrapping_a_p99.py` | Bootstrapping a p99 | after `pip install numpy` |
 
 ## Follow-along lab
 
@@ -127,3 +127,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Change sigma in the lab; compare mean and median
 - [ ] Compare both models at several training sizes
 - [ ] Write the four interview answers yourself
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 15 December 2026.** The video gives a mean latency of 80 milliseconds in one example. With 99 users at 50 milliseconds and one at four seconds, the mean is about 90.

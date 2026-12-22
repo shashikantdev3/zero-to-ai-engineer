@@ -24,10 +24,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_split_on_headings_first.py` | Split on headings first | after `pip install langchain_text_splitters` |
-| `code/02_put_the_heading_path_back_in.py` | Put the heading path back in | after `pip install langchain_text_splitters` |
+| `code/01_split_on_headings_first.py` | Split on headings first | after `pip install langchain-text-splitters` |
+| `code/02_put_the_heading_path_back_in.py` | Put the heading path back in | after `pip install langchain-text-splitters` |
 | `code/03_lab_see_a_rule_cut_in_half.py` | See a rule cut in half | yes |
-| `code/04_bm25_in_a_few_lines.py` | BM25 in a few lines | yes |
+| `code/04_bm25_in_a_few_lines.py` | BM25 in a few lines | after `pip install rank-bm25` |
 
 ## Follow-along lab
 

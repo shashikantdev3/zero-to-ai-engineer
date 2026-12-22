@@ -21,7 +21,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_one_wrong_word_breaks_the_task.py` | One Wrong Word Breaks the Task | after `pip install jiwer` |
-| `code/02_search_a_chart_with_words.py` | Search a Chart With Words | after `pip install pillow sentence_transformers` |
+| `code/02_search_a_chart_with_words.py` | Search a Chart With Words | after `pip install pillow sentence-transformers` |
 | `code/03_lab_error_rate_and_the_slow_tail.py` | Error Rate and the Slow Tail | yes |
 
 ## Follow-along lab

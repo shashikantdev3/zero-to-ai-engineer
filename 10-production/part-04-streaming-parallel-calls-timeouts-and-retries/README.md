@@ -24,13 +24,13 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_an_sse_generator_over_a_model_stream.py` | An SSE generator over a model stream | yes |
-| `code/02_the_post_route_that_streams.py` | The POST route that streams | after `pip install fastapi pydantic` |
+| `code/01_an_sse_generator_over_a_model_stream.py` | An SSE generator over a model stream | with your API key |
+| `code/02_the_post_route_that_streams.py` | The POST route that streams | no: a fragment of the slide, see the note |
 | `code/03_a_semaphore_around_each_call.py` | A semaphore around each call | yes |
 | `code/04_gather_three_calls_at_once.py` | Gather three calls at once | yes |
-| `code/05_client_timeouts_plus_a_deadline.py` | Client timeouts plus a deadline | yes |
+| `code/05_client_timeouts_plus_a_deadline.py` | Client timeouts plus a deadline | after `pip install httpx` |
 | `code/06_which_errors_deserve_a_retry.py` | Which errors deserve a retry | yes |
-| `code/07_the_retry_loop_with_full_jitter.py` | The retry loop with full jitter | yes |
+| `code/07_the_retry_loop_with_full_jitter.py` | The retry loop with full jitter | no: a fragment of the slide, see the note |
 | `code/08_lab_watch_jitter_and_stacked_retries.py` | Watch jitter and stacked retries | yes |
 
 ## Follow-along lab

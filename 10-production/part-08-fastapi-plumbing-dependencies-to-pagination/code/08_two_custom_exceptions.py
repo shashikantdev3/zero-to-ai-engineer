@@ -3,7 +3,7 @@ Slide: Two custom exceptions
 Run: python 08_two_custom_exceptions.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 

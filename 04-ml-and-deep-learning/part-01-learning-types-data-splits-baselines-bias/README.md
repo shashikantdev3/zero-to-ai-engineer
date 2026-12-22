@@ -22,12 +22,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_drop_unripe_rows_set_the_cut_offs.py` | Drop unripe rows, set the cut-offs | yes |
-| `code/02_slice_the_three_sets.py` | Slice the three sets | yes |
-| `code/03_only_for_data_with_no_time_order.py` | Only for data with no time order | yes |
-| `code/04_a_dummy_classifier_as_baseline.py` | A dummy classifier as baseline | yes |
+| `code/01_drop_unripe_rows_set_the_cut_offs.py` | Drop unripe rows, set the cut-offs | after `pip install pandas` |
+| `code/02_slice_the_three_sets.py` | Slice the three sets | after `pip install pandas` |
+| `code/03_only_for_data_with_no_time_order.py` | Only for data with no time order | after `pip install scikit-learn` |
+| `code/04_a_dummy_classifier_as_baseline.py` | A dummy classifier as baseline | after `pip install scikit-learn` |
 | `code/05_lab_the_97_percent_trap.py` | The 97 percent trap | yes |
-| `code/06_a_learning_curve_in_time_order.py` | A learning curve, in time order | yes |
+| `code/06_a_learning_curve_in_time_order.py` | A learning curve, in time order | after `pip install scikit-learn` |
 
 ## Follow-along lab
 

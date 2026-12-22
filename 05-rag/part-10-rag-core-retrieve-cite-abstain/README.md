@@ -27,8 +27,8 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_retrieval_with_a_permission_filter.py` | Retrieval with a permission filter | yes |
-| `code/02_calling_the_model.py` | Calling the model | yes |
-| `code/03_the_answer_function.py` | The answer function | yes |
+| `code/02_calling_the_model.py` | Calling the model | with your API key |
+| `code/03_the_answer_function.py` | The answer function | with your API key |
 | `code/04_lab_an_idempotent_sync_job.py` | An idempotent sync job | yes |
 | `code/05_a_citation_validator.py` | A citation validator | yes |
 | `code/06_testing_the_validator.py` | Testing the validator | yes |
@@ -152,3 +152,10 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Test the permission filter, two users
 - [ ] Break the citation validator three ways
 - [ ] Write the RAG answer in three sentences
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The sync job in the video compares keys by the plain start of the name. Syncing a document called "leave" would then also delete the chunks of "leave-2025". The code here compares "leave#", so only that document is touched. If you copied the old line, change it.
+- **Correction, 22 December 2026.** The video measures index lag as the source change minus the last index time. That number says how old the old copy was, not how long the change has been waiting. The code here takes the documents that changed after their last index, and counts from the change until now.

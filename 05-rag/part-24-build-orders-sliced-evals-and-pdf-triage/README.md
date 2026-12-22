@@ -24,10 +24,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_per_segment_report_in_pandas.py` | A Per-Segment Report in Pandas | yes |
+| `code/01_a_per_segment_report_in_pandas.py` | A Per-Segment Report in Pandas | after `pip install pandas` |
 | `code/02_spotting_broken_text.py` | Spotting Broken Text | yes |
 | `code/03_is_the_page_mostly_image.py` | Is the Page Mostly Image? | after `pip install pymupdf` |
-| `code/04_one_route_per_page.py` | One Route per Page | yes |
+| `code/04_one_route_per_page.py` | One Route per Page | no: a fragment of the slide, see the note |
 | `code/05_lab_lab_route_a_mixed_file.py` | Lab: Route a Mixed File | yes |
 
 ## Follow-along lab

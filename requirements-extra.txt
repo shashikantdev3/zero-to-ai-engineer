@@ -1,0 +1,34 @@
+# Heavier or optional packages, used by a few parts only. Install what a file asks for:
+# every such file names its packages in a "# Needs:" line at the top.
+torch
+transformers
+sentence-transformers
+datasets
+peft
+trl
+faiss-cpu
+langgraph
+langchain
+langchain-core
+langchain-anthropic
+langchain-text-splitters
+crewai
+xgboost
+lightgbm
+imbalanced-learn
+statsmodels
+shap
+rank-bm25
+qdrant-client
+pymupdf
+pillow
+jiwer
+rouge-score
+deepeval
+presidio-analyzer
+presidio-anonymizer
+redis
+requests
+msal
+azure-identity
+azure-ai-contentsafety

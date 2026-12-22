@@ -24,8 +24,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_parsing_retry_after_both_ways.py` | Parsing Retry-After both ways | yes |
 | `code/02_each_attempt_inside_the_time_left.py` | Each attempt inside the time left | yes |
-| `code/03_computing_the_next_delay.py` | Computing the next delay | yes |
-| `code/04_the_retry_loop_itself.py` | The retry loop itself | yes |
+| `code/03_computing_the_next_delay.py` | Computing the next delay | no: a fragment of the slide, see the note |
+| `code/04_the_retry_loop_itself.py` | The retry loop itself | no: a fragment of the slide, see the note |
 | `code/05_full_jitter_in_one_line.py` | Full jitter in one line | yes |
 | `code/06_lab_lab_plain_backoff_versus_jitter.py` | Lab: plain backoff versus jitter | yes |
 

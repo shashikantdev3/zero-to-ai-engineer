@@ -4,6 +4,8 @@ Run: python 05_pause_then_resume_the_thread.py
 """
 # Needs: pip install langgraph
 # (not run while building this repo, because the package was not installed there)
+# Note: this is a fragment from the slide. It uses names set up in the files before it (Command, InMemorySaver, S, approval),
+# so its functions stop with NameError when you call them on their own.
 from langgraph.graph import StateGraph
 g = StateGraph(S)
 g.add_node("approval", approval)

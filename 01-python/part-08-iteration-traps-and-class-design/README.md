@@ -34,7 +34,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/06_chunk_init_repr_len.py` | Chunk: init, repr, len | yes |
 | `code/07_chunk_eq_and_hash_together.py` | Chunk: eq and hash together | yes |
 | `code/08_protocol_and_abc_side_by_side.py` | Protocol and ABC side by side | yes |
-| `code/09_the_agent_holds_its_parts.py` | The agent holds its parts | yes |
+| `code/09_the_agent_holds_its_parts.py` | The agent holds its parts | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

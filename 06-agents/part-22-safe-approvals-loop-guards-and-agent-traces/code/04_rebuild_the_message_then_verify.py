@@ -3,6 +3,8 @@ Slide: Rebuild the message, then verify
 Run: python 04_rebuild_the_message_then_verify.py
 """
 # Needs: pip install cryptography
+# Note: this is a fragment from the slide. It uses names set up in the files before it (PUBKEYS, approval_msg, authorised),
+# so its functions stop with NameError when you call them on their own.
 from cryptography.exceptions import (
     InvalidSignature)
 def verify(meta, sig, inc, run_plan, req):

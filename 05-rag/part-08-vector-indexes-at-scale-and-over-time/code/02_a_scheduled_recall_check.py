@@ -2,6 +2,8 @@
 Slide: A scheduled recall check
 Run: python 02_a_scheduled_recall_check.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (alert),
+# so its functions stop with NameError when you call them on their own.
 def recall_check(queries, ann, exact,
                  k=10, floor=0.9):
     scores = []

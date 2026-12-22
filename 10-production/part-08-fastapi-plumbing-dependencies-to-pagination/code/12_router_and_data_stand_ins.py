@@ -3,7 +3,7 @@ Slide: Router and data stand-ins
 Run: python 12_router_and_data_stand_ins.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from fastapi import APIRouter, FastAPI
 
 app = FastAPI()

@@ -24,13 +24,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_permutation_importance_in_scikit_learn.py` | Permutation importance in scikit-learn | yes |
-| `code/02_shap_values_for_five_cases.py` | SHAP values for five cases | after `pip install pandas shap` |
-| `code/03_k_means_with_a_silhouette_score.py` | k-means with a silhouette score | yes |
+| `code/01_permutation_importance_in_scikit_learn.py` | Permutation importance in scikit-learn | after `pip install scikit-learn` |
+| `code/02_shap_values_for_five_cases.py` | SHAP values for five cases | no: a fragment of the slide, see the note |
+| `code/03_k_means_with_a_silhouette_score.py` | k-means with a silhouette score | after `pip install scikit-learn` |
 | `code/04_lab_two_centres_six_points_by_hand.py` | Two centres, six points, by hand | yes |
-| `code/05_pca_keeping_95_percent_of_variance.py` | PCA keeping 95 percent of variance | yes |
-| `code/06_scoring_with_isolation_forest.py` | Scoring with Isolation Forest | yes |
-| `code/07_a_multilayer_perceptron_in_pytorch.py` | A multilayer perceptron in PyTorch | yes |
+| `code/05_pca_keeping_95_percent_of_variance.py` | PCA keeping 95 percent of variance | after `pip install scikit-learn` |
+| `code/06_scoring_with_isolation_forest.py` | Scoring with Isolation Forest | after `pip install numpy scikit-learn` |
+| `code/07_a_multilayer_perceptron_in_pytorch.py` | A multilayer perceptron in PyTorch | after `pip install torch` |
 
 ## Follow-along lab
 

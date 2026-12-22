@@ -22,14 +22,14 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_sample_data_and_running_totals.py` | Sample data and running totals | yes |
-| `code/02_pool_the_counts_across_days.py` | Pool the counts across days | yes |
-| `code/03_expected_cost_in_a_few_lines.py` | Expected cost in a few lines | yes |
+| `code/01_sample_data_and_running_totals.py` | Sample data and running totals | after `pip install numpy pandas` |
+| `code/02_pool_the_counts_across_days.py` | Pool the counts across days | after `pip install numpy pandas` |
+| `code/03_expected_cost_in_a_few_lines.py` | Expected cost in a few lines | after `pip install numpy` |
 | `code/04_lab_find_the_cheapest_threshold.py` | Find the cheapest threshold | yes |
-| `code/05_data_sorted_by_time.py` | Data sorted by time | yes |
-| `code/06_calibrate_then_check_the_curve.py` | Calibrate, then check the curve | yes |
-| `code/07_validation_data_with_few_frauds.py` | Validation data with few frauds | yes |
-| `code/08_paired_bootstrap_of_the_difference.py` | Paired bootstrap of the difference | yes |
+| `code/05_data_sorted_by_time.py` | Data sorted by time | after `pip install numpy scikit-learn` |
+| `code/06_calibrate_then_check_the_curve.py` | Calibrate, then check the curve | after `pip install numpy scikit-learn` |
+| `code/07_validation_data_with_few_frauds.py` | Validation data with few frauds | after `pip install numpy scikit-learn` |
+| `code/08_paired_bootstrap_of_the_difference.py` | Paired bootstrap of the difference | after `pip install numpy scikit-learn` |
 
 ## Follow-along lab
 

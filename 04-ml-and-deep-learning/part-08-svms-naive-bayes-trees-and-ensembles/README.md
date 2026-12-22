@@ -24,12 +24,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_an_rbf_kernel_svm_in_scikit_learn.py` | An RBF kernel SVM in scikit-learn | yes |
-| `code/02_a_ticket_classifier_baseline.py` | A ticket classifier baseline | yes |
-| `code/03_a_small_tree_you_can_read.py` | A small tree you can read | yes |
+| `code/01_an_rbf_kernel_svm_in_scikit_learn.py` | An RBF kernel SVM in scikit-learn | after `pip install scikit-learn` |
+| `code/02_a_ticket_classifier_baseline.py` | A ticket classifier baseline | after `pip install scikit-learn` |
+| `code/03_a_small_tree_you_can_read.py` | A small tree you can read | after `pip install scikit-learn` |
 | `code/04_lab_score_a_split_with_gini_impurity.py` | Score a split with Gini impurity | yes |
-| `code/05_a_random_forest_with_oob_score.py` | A random forest with OOB score | yes |
-| `code/06_boosting_with_early_stopping.py` | Boosting with early stopping | yes |
+| `code/05_a_random_forest_with_oob_score.py` | A random forest with OOB score | after `pip install scikit-learn` |
+| `code/06_boosting_with_early_stopping.py` | Boosting with early stopping | after `pip install scikit-learn` |
 
 ## Follow-along lab
 

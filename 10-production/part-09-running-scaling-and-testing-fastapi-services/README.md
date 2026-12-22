@@ -25,14 +25,14 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_the_bad_and_the_legacy_endpoint.py` | The bad and the legacy endpoint | after `pip install fastapi requests` |
-| `code/02_the_good_endpoint.py` | The good endpoint | after `pip install fastapi httpx` |
+| `code/02_the_good_endpoint.py` | The good endpoint | no: a fragment of the slide, see the note |
 | `code/03_lab_count_the_token_buckets.py` | Count the token buckets | yes |
 | `code/04_a_stand_in_model_stream.py` | A stand-in model stream | after `pip install fastapi` |
 | `code/05_the_websocket_endpoint.py` | The WebSocket endpoint | after `pip install fastapi` |
 | `code/06_app_setup_and_a_fake_model.py` | App setup and a fake model | after `pip install fastapi` |
 | `code/07_the_endpoint_under_test.py` | The endpoint under test | after `pip install fastapi` |
-| `code/08_override_and_test_the_happy_path.py` | Override and test the happy path | after `pip install fastapi` |
-| `code/09_test_the_malformed_reply.py` | Test the malformed reply | yes |
+| `code/08_override_and_test_the_happy_path.py` | Override and test the happy path | no: a fragment of the slide, see the note |
+| `code/09_test_the_malformed_reply.py` | Test the malformed reply | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

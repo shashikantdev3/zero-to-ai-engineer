@@ -24,12 +24,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_activations_and_the_output_rule.py` | Activations and the output rule | yes |
-| `code/02_backprop_on_a_single_weight.py` | Backprop on a single weight | yes |
-| `code/03_backward_clip_then_step.py` | Backward, clip, then step | yes |
+| `code/01_activations_and_the_output_rule.py` | Activations and the output rule | after `pip install torch` |
+| `code/02_backprop_on_a_single_weight.py` | Backprop on a single weight | after `pip install torch` |
+| `code/03_backward_clip_then_step.py` | Backward, clip, then step | after `pip install torch` |
 | `code/04_lab_multiply_a_gradient_twenty_times.py` | Multiply a gradient twenty times | yes |
-| `code/05_both_layers_in_pytorch.py` | Both layers in PyTorch | yes |
-| `code/06_softmax_with_a_temperature.py` | Softmax with a temperature | yes |
+| `code/05_both_layers_in_pytorch.py` | Both layers in PyTorch | after `pip install torch` |
+| `code/06_softmax_with_a_temperature.py` | Softmax with a temperature | after `pip install numpy` |
 
 ## Follow-along lab
 

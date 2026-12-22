@@ -24,13 +24,13 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_check_the_stop_reason.py` | Check the Stop Reason | yes |
-| `code/02_a_helper_that_asks_once.py` | A Helper That Asks Once | yes |
-| `code/03_repeat_runs_measure_agreement.py` | Repeat Runs, Measure Agreement | yes |
+| `code/01_check_the_stop_reason.py` | Check the Stop Reason | with your API key |
+| `code/02_a_helper_that_asks_once.py` | A Helper That Asks Once | with your API key |
+| `code/03_repeat_runs_measure_agreement.py` | Repeat Runs, Measure Agreement | with your API key |
 | `code/04_lab_watch_a_rounding_error_flip_a_token.py` | Watch a Rounding Error Flip a Token | yes |
-| `code/05_set_effort_read_the_usage.py` | Set Effort, Read the Usage | yes |
-| `code/06_define_the_shape_exactly.py` | Define the Shape Exactly | yes |
-| `code/07_correctness_lives_in_code.py` | Correctness Lives in Code | yes |
+| `code/05_set_effort_read_the_usage.py` | Set Effort, Read the Usage | with your API key |
+| `code/06_define_the_shape_exactly.py` | Define the Shape Exactly | after `pip install pydantic` |
+| `code/07_correctness_lives_in_code.py` | Correctness Lives in Code | after `pip install pydantic` |
 
 ## Follow-along lab
 

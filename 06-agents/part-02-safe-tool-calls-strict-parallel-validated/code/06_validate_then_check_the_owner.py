@@ -2,6 +2,8 @@
 Slide: Validate, then check the owner
 Run: python 06_validate_then_check_the_owner.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (RefundArgs, ValidationError, fail, orders),
+# so its functions stop with NameError when you call them on their own.
 def refund_tool(raw: dict, user_id: str):
     # user_id comes from the verified token
     try:

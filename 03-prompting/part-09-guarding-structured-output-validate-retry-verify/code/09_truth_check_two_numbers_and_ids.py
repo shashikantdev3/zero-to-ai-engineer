@@ -2,6 +2,8 @@
 Slide: Truth check two: numbers and IDs
 Run: python 09_truth_check_two_numbers_and_ids.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (Decimal, InvalidOperation, NUMBER, POST, ...),
+# so its functions stop with NameError when you call them on their own.
 def numbers_in(source):
     found = set()
     for m in NUMBER.findall(source):

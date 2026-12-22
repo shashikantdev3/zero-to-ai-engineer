@@ -2,7 +2,7 @@
 Slide: Type-only imports
 Run: python 08_type_only_imports.py
 """
-# Needs: pip install myapp
+# Note: myapp stands for your own project. It is only imported while type checking, so this file runs as it is.
 # retriever.py
 from __future__ import annotations
 from typing import TYPE_CHECKING

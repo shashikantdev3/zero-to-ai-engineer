@@ -24,11 +24,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_auc_from_the_mann_whitney_u.py` | AUC from the Mann-Whitney U | yes |
-| `code/02_pick_the_right_probability_column.py` | Pick the right probability column | yes |
+| `code/01_auc_from_the_mann_whitney_u.py` | AUC from the Mann-Whitney U | after `pip install numpy scipy scikit-learn` |
+| `code/02_pick_the_right_probability_column.py` | Pick the right probability column | after `pip install numpy scipy scikit-learn` |
 | `code/03_lab_count_the_winning_pairs_by_hand.py` | Count the winning pairs by hand | yes |
-| `code/04_an_ece_function.py` | An ECE function | yes |
-| `code/05_same_data_different_bins.py` | Same data, different bins | yes |
+| `code/04_an_ece_function.py` | An ECE function | after `pip install numpy` |
+| `code/05_same_data_different_bins.py` | Same data, different bins | after `pip install numpy scikit-learn` |
 | `code/06_undo_the_undersampling.py` | Undo the undersampling | yes |
 
 ## Follow-along lab

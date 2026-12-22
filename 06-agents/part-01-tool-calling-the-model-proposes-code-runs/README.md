@@ -24,17 +24,17 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_describe_the_tool.py` | Describe the tool | yes |
-| `code/02_ask_then_keep_the_turn.py` | Ask, then keep the turn | yes |
+| `code/01_describe_the_tool.py` | Describe the tool | with your API key |
+| `code/02_ask_then_keep_the_turn.py` | Ask, then keep the turn | with your API key |
 | `code/03_treat_arguments_as_untrusted.py` | Treat arguments as untrusted | yes |
-| `code/04_package_the_results.py` | Package the results | yes |
-| `code/05_send_the_results_back.py` | Send the results back | yes |
+| `code/04_package_the_results.py` | Package the results | with your API key |
+| `code/05_send_the_results_back.py` | Send the results back | with your API key |
 | `code/06_the_argument_schema.py` | The argument schema | yes |
 | `code/07_the_tool_in_a_stable_order.py` | The tool, in a stable order | yes |
 | `code/08_lab_check_the_shape_of_arguments.py` | Check the shape of arguments | yes |
 | `code/09_a_bad_and_a_good_description.py` | A bad and a good description | yes |
-| `code/10_a_tool_to_classify_incidents.py` | A tool to classify incidents | yes |
-| `code/11_force_that_one_tool.py` | Force that one tool | yes |
+| `code/10_a_tool_to_classify_incidents.py` | A tool to classify incidents | with your API key |
+| `code/11_force_that_one_tool.py` | Force that one tool | with your API key |
 
 ## Follow-along lab
 

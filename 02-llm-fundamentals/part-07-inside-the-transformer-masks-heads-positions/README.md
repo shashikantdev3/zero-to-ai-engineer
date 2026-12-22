@@ -22,10 +22,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_building_the_mask_in_numpy.py` | Building the mask in NumPy | yes |
+| `code/01_building_the_mask_in_numpy.py` | Building the mask in NumPy | after `pip install numpy` |
 | `code/02_lab_a_causal_mask_in_plain_python.py` | A causal mask in plain Python | yes |
-| `code/03_multi_head_attention_in_numpy.py` | Multi-head attention in NumPy | yes |
-| `code/04_sinusoidal_encoding_in_numpy.py` | Sinusoidal encoding in NumPy | yes |
+| `code/03_multi_head_attention_in_numpy.py` | Multi-head attention in NumPy | after `pip install numpy` |
+| `code/04_sinusoidal_encoding_in_numpy.py` | Sinusoidal encoding in NumPy | after `pip install numpy` |
 
 ## Follow-along lab
 

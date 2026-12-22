@@ -24,10 +24,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_psi_function.py` | A PSI function | yes |
-| `code/02_an_alert_level_from_resampling.py` | An alert level from resampling | yes |
+| `code/01_a_psi_function.py` | A PSI function | after `pip install numpy` |
+| `code/02_an_alert_level_from_resampling.py` | An alert level from resampling | after `pip install numpy` |
 | `code/03_lab_watch_psi_shrink_with_more_rows.py` | Watch PSI shrink with more rows | yes |
-| `code/04_accuracy_by_week_and_segment.py` | Accuracy by week and segment | yes |
+| `code/04_accuracy_by_week_and_segment.py` | Accuracy by week and segment | after `pip install pandas` |
 | `code/05_an_alert_config_as_data.py` | An alert config, as data | yes |
 | `code/06_a_stand_in_model_that_times_out.py` | A stand-in model that times out | yes |
 | `code/07_falling_back_on_timeout.py` | Falling back on timeout | yes |

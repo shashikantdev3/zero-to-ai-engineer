@@ -29,7 +29,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/05_lab_watch_a_semantic_cache_leak.py` | Watch a semantic cache leak | yes |
 | `code/06_building_the_sandbox_command.py` | Building the sandbox command | yes |
 | `code/07_limits_mount_and_timeout.py` | Limits, mount, and timeout | yes |
-| `code/08_validating_an_action_with_pydantic.py` | Validating an action with Pydantic | yes |
+| `code/08_validating_an_action_with_pydantic.py` | Validating an action with Pydantic | after `pip install pydantic` |
 
 ## Follow-along lab
 

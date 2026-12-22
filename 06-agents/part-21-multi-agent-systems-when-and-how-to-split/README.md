@@ -24,8 +24,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_the_finding_schema.py` | The Finding schema | yes |
-| `code/02_the_evidence_check.py` | The evidence check | yes |
+| `code/01_the_finding_schema.py` | The Finding schema | after `pip install pydantic` |
+| `code/02_the_evidence_check.py` | The evidence check | after `pip install pydantic` |
 | `code/03_lab_break_the_evidence_check.py` | Break the evidence check | yes |
 
 ## Follow-along lab

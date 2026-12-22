@@ -3,6 +3,8 @@ Slide: Honour the header, add jitter
 Run: python 03_honour_the_header_add_jitter.py
 """
 # --- repeated from 02_reading_every_retry_after_form.py so this file runs on its own ---
+# Note: this is a fragment from the slide. It uses names set up in the files before it (seconds_until),
+# so its functions stop with NameError when you call them on their own.
 def retry_after_seconds(h, default=1.0):
     # provider-specific header, check first
     if "retry-after-ms" in h:

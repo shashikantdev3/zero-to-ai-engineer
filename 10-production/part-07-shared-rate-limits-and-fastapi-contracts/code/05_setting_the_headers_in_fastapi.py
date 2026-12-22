@@ -3,7 +3,7 @@ Slide: Setting the headers in FastAPI
 Run: python 05_setting_the_headers_in_fastapi.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from fastapi import HTTPException, Response
 def rate_headers(resp: Response, limit: int,
                  left: int, reset_s: int):

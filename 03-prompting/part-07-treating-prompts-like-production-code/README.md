@@ -24,10 +24,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_the_template_text.py` | The Template Text | after `pip install langchain_core` |
-| `code/02_filling_the_template_safely.py` | Filling the Template Safely | no: ModuleNotFoundError, see the note in the file |
+| `code/01_the_template_text.py` | The Template Text | after `pip install langchain-core` |
+| `code/02_filling_the_template_safely.py` | Filling the Template Safely | stops on purpose, see the note |
 | `code/03_a_versioned_prompt_record.py` | A Versioned Prompt Record | yes |
-| `code/04_blocking_a_critical_regression.py` | Blocking a Critical Regression | no: a message, see the note in the file |
+| `code/04_blocking_a_critical_regression.py` | Blocking a Critical Regression | stops on purpose, see the note |
 | `code/05_lab_average_up_release_blocked.py` | Average Up, Release Blocked | yes |
 | `code/06_prompt_and_model_one_release.py` | Prompt and Model, One Release | yes |
 

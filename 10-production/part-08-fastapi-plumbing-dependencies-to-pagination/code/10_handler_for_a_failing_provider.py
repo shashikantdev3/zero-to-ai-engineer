@@ -3,7 +3,7 @@ Slide: Handler for a failing provider
 Run: python 10_handler_for_a_failing_provider.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 08_two_custom_exceptions.py, 09_one_builder_for_every_error.py so this file runs on its own ---
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse

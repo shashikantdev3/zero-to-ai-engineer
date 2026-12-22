@@ -123,3 +123,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Define 'resolved' in one line.
 - [ ] Write the break-even formula from memory.
 - [ ] Rerun the lab at 8,000 tokens.
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 21 December 2026.** The video says vLLM uses 0.9 of the GPU memory by default. Current versions choose 1.0 with their extensible KV cache, and 0.92 without it. The sums here still use 0.9 as an example. Set the value yourself. Source: [1](https://docs.vllm.ai/en/latest/configuration/engine_args/).

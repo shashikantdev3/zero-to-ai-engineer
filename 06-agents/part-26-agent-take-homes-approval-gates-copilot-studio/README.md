@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_requesting_approval.py` | Requesting approval | yes |
-| `code/02_resuming_after_approval.py` | Resuming after approval | yes |
+| `code/02_resuming_after_approval.py` | Resuming after approval | no: a fragment of the slide, see the note |
 | `code/03_lab_break_the_gate_on_purpose.py` | Break the gate on purpose | yes |
 
 ## Follow-along lab

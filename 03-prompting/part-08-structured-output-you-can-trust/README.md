@@ -24,13 +24,13 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_wire_schema_and_domain_model.py` | Wire schema and domain model | yes |
-| `code/02_making_the_schema_strict.py` | Making the schema strict | yes |
-| `code/03_calling_with_the_schema.py` | Calling with the schema | yes |
+| `code/01_wire_schema_and_domain_model.py` | Wire schema and domain model | after `pip install pydantic` |
+| `code/02_making_the_schema_strict.py` | Making the schema strict | after `pip install pydantic` |
+| `code/03_calling_with_the_schema.py` | Calling with the schema | with your API key, after `pip install anthropic pydantic` |
 | `code/04_lab_build_a_tiny_token_mask.py` | Build a tiny token mask | yes |
 | `code/05_defining_the_tool.py` | Defining the tool | yes |
-| `code/06_handler_setup.py` | Handler setup | yes |
-| `code/07_validate_check_then_run.py` | Validate, check, then run | yes |
+| `code/06_handler_setup.py` | Handler setup | after `pip install pydantic` |
+| `code/07_validate_check_then_run.py` | Validate, check, then run | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

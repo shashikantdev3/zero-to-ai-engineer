@@ -137,3 +137,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Explain the three roles in three sentences
 - [ ] Name one tool, resource, prompt
 - [ ] Write a stdio server logging to stderr
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** The video describes the 2025 revisions of MCP. In the current revision, 2026-07-28, there is no initialize handshake and no protocol session. Every request carries its own version and capabilities, and servers answer a server/discover request. Roots and sampling still exist but are deprecated, so do not build new work on them. The code here is for version 1 of the Python SDK. Install it with pip install "mcp<2", or use the new name, MCPServer, from version 2. Source: [1](https://modelcontextprotocol.io/specification/2026-07-28/changelog), [2](https://modelcontextprotocol.io/specification/2026-07-28/deprecated).

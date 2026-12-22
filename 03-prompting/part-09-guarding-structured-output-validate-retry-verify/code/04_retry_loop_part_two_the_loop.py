@@ -2,6 +2,8 @@
 Slide: Retry loop, part two: the loop
 Run: python 04_retry_loop_part_two_the_loop.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (Invoice, NeedsHumanReview, ValidationError, check_truth, ...),
+# so its functions stop with NameError when you call them on their own.
 def extract(text, max_attempts=3):
     msgs = [{"role": "user", "content": text}]
     check = Invoice.model_validate_json

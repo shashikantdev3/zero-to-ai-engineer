@@ -3,7 +3,7 @@ Slide: The good endpoint
 Run: python 02_the_good_endpoint.py
 """
 # Needs: pip install fastapi httpx
-# (not run while building this repo, because the package was not installed there)
+# Note: this is a fragment from the slide. It uses names that are set up in the files before it, so on its own it stops with NameError.
 import httpx
 from fastapi import Depends
 

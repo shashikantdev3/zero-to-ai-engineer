@@ -103,3 +103,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Check three packages' release history
 - [ ] Add a second service to the lab
 - [ ] Write your 403 answer in three sentences
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** The role called Azure AI User in older material is now named Foundry User. Microsoft says the role ID and the core permissions did not change. Source: [1](https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry).

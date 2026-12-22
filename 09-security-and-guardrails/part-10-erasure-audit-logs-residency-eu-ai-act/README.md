@@ -137,3 +137,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Build and break the hash chain lab
 - [ ] List where traces and backups live
 - [ ] Classify one use case under the AI Act
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** The video says some dates may be amended. They were. Under the AI Omnibus, in force since 27 July 2026, the rules for high-risk uses in areas such as employment and education apply from 2 December 2027, and for AI inside regulated products from 2 August 2028. Transparency rules apply from August 2026, with some exceptions. Source: [1](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai).

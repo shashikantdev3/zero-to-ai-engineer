@@ -22,7 +22,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_self_attention_in_numpy.py` | Self-attention in NumPy | yes |
+| `code/01_self_attention_in_numpy.py` | Self-attention in NumPy | after `pip install numpy` |
 | `code/02_lab_scaling_and_squares_in_python.py` | Scaling and squares in Python | yes |
 
 ## Follow-along lab

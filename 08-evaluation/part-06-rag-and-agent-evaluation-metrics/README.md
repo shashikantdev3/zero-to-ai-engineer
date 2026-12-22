@@ -29,7 +29,7 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | `code/01_rank_weighted_context_precision.py` | Rank-weighted context precision | yes |
 | `code/02_lab_move_good_chunks_watch_the_score.py` | Move good chunks, watch the score | yes |
 | `code/03_the_groundedness_judge_prompt.py` | The groundedness judge prompt | yes |
-| `code/04_scoring_the_share_of_supported_claims.py` | Scoring the share of supported claims | yes |
+| `code/04_scoring_the_share_of_supported_claims.py` | Scoring the share of supported claims | no: a fragment of the slide, see the note |
 | `code/05_a_toy_judge_quote_matching.py` | A toy judge: quote matching | yes |
 | `code/06_a_rubric_judge_prompt.py` | A rubric judge prompt | yes |
 | `code/07_running_the_judge_with_claude.py` | Running the judge with Claude | with your API key |

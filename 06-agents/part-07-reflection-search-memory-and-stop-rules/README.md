@@ -23,8 +23,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_the_run_state.py` | The run state | yes |
-| `code/02_steps_budget_poll_cap.py` | Steps, budget, poll cap | yes |
-| `code/03_loop_guard_and_counting.py` | Loop guard and counting | yes |
+| `code/02_steps_budget_poll_cap.py` | Steps, budget, poll cap | no: a fragment of the slide, see the note |
+| `code/03_loop_guard_and_counting.py` | Loop guard and counting | no: a fragment of the slide, see the note |
 | `code/04_wiring_before_call.py` | Wiring before_call | yes |
 | `code/05_lab_watch_the_rules_fire.py` | Watch the rules fire | yes |
 

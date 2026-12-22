@@ -125,3 +125,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Write five reference answers
 - [ ] Add a partial case to the lab
 - [ ] Trigger every rung of diagnose
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The example trace in the video lists retrieved chunks that are missing from the index, which cannot happen. The code here has the full index list. The diagnosis stays the same.

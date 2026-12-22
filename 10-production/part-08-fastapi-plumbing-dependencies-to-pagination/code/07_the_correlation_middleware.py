@@ -3,7 +3,7 @@ Slide: The correlation middleware
 Run: python 07_the_correlation_middleware.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 06_the_id_format_rule.py so this file runs on its own ---
 import re
 import uuid

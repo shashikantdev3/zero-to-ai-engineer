@@ -2,6 +2,7 @@
 Follow-along lab: An idempotent sync job
 Run: python 04_lab_an_idempotent_sync_job.py
 """
+# Corrected after the video. The part README says what changed and why.
 import zlib
 index = {}
 def sync(doc, chunks):
@@ -10,7 +11,7 @@ def sync(doc, chunks):
         h = zlib.crc32(t.encode())
         new[f"{doc}#{n}#{h}"] = t
     for k in list(index):
-        if k.startswith(doc) and k not in new:
+        if k.startswith(doc + "#") and k not in new:
             del index[k]
     index.update(new)
 for run in ("ab", "ab", "ac", ""):

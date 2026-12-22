@@ -22,8 +22,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_closed_schema_in_pydantic.py` | A closed schema in Pydantic | yes |
-| `code/02_off_schema_output_fails.py` | Off-schema output fails | yes |
+| `code/01_a_closed_schema_in_pydantic.py` | A closed schema in Pydantic | after `pip install pydantic` |
+| `code/02_off_schema_output_fails.py` | Off-schema output fails | after `pip install pydantic` |
 | `code/03_one_golden_record.py` | One golden record | yes |
 | `code/04_hit_rate_and_mrr_in_code.py` | Hit rate and MRR in code | yes |
 | `code/05_ndcg_at_k_in_code.py` | NDCG at k in code | yes |

@@ -24,14 +24,14 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_linear_layer_with_shapes.py` | A Linear Layer With Shapes | yes |
+| `code/01_a_linear_layer_with_shapes.py` | A Linear Layer With Shapes | after `pip install numpy` |
 | `code/02_checking_a_gradient_by_hand.py` | Checking a Gradient by Hand | yes |
 | `code/03_lab_forward_versus_central_differences.py` | Forward Versus Central Differences | yes |
 | `code/04_expected_cost_of_a_threshold.py` | Expected Cost of a Threshold | yes |
 | `code/05_scale_pos_weight_in_xgboost.py` | scale_pos_weight in XGBoost | after `pip install numpy xgboost` |
 | `code/06_inflated_scores_after_weighting.py` | Inflated Scores After Weighting | after `pip install numpy xgboost` |
-| `code/07_a_tiny_labelled_table.py` | A Tiny Labelled Table | yes |
-| `code/08_trust_weights_and_maturity.py` | Trust, Weights and Maturity | yes |
+| `code/07_a_tiny_labelled_table.py` | A Tiny Labelled Table | after `pip install numpy pandas` |
+| `code/08_trust_weights_and_maturity.py` | Trust, Weights and Maturity | after `pip install numpy pandas` |
 
 ## Follow-along lab
 

@@ -24,15 +24,15 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_setup_and_a_token_verifier.py` | Setup and a token verifier | after `pip install fastapi jwt` |
-| `code/02_the_current_user_dependency.py` | The current user dependency | after `pip install fastapi` |
-| `code/03_using_the_dependencies.py` | Using the dependencies | after `pip install fastapi` |
+| `code/01_setup_and_a_token_verifier.py` | Setup and a token verifier | after `pip install fastapi PyJWT` |
+| `code/02_the_current_user_dependency.py` | The current user dependency | no: a fragment of the slide, see the note |
+| `code/03_using_the_dependencies.py` | Using the dependencies | no: a fragment of the slide, see the note |
 | `code/04_the_lifespan_function.py` | The lifespan function | after `pip install fastapi httpx` |
 | `code/05_wire_it_up_and_share_it.py` | Wire it up and share it | after `pip install fastapi httpx` |
 | `code/06_the_id_format_rule.py` | The ID format rule | after `pip install fastapi` |
 | `code/07_the_correlation_middleware.py` | The correlation middleware | after `pip install fastapi` |
 | `code/08_two_custom_exceptions.py` | Two custom exceptions | after `pip install fastapi` |
-| `code/09_one_builder_for_every_error.py` | One builder for every error | yes |
+| `code/09_one_builder_for_every_error.py` | One builder for every error | no: a fragment of the slide, see the note |
 | `code/10_handler_for_a_failing_provider.py` | Handler for a failing provider | after `pip install fastapi` |
 | `code/11_handler_for_bad_model_output.py` | Handler for bad model output | after `pip install fastapi` |
 | `code/12_router_and_data_stand_ins.py` | Router and data stand-ins | after `pip install fastapi` |

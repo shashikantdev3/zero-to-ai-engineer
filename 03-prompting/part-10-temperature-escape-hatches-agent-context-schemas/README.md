@@ -22,10 +22,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_schema_with_a_way_out.py` | A schema with a way out | yes |
+| `code/01_a_schema_with_a_way_out.py` | A schema with a way out | after `pip install pydantic` |
 | `code/02_trim_a_tool_result.py` | Trim a tool result | yes |
 | `code/03_lab_watch_a_result_shrink.py` | Watch a result shrink | yes |
-| `code/04_descriptions_written_as_rules.py` | Descriptions written as rules | yes |
+| `code/04_descriptions_written_as_rules.py` | Descriptions written as rules | after `pip install pydantic` |
 
 ## Follow-along lab
 

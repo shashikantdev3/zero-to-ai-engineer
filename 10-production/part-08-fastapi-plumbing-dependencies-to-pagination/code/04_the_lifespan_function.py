@@ -3,7 +3,7 @@ Slide: The lifespan function
 Run: python 04_the_lifespan_function.py
 """
 # Needs: pip install fastapi httpx
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from contextlib import asynccontextmanager
 import httpx
 from fastapi import FastAPI, Request

@@ -27,13 +27,13 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_building_few_shot_messages.py` | Building Few-Shot Messages | yes |
-| `code/02_sending_the_examples.py` | Sending the Examples | yes |
+| `code/02_sending_the_examples.py` | Sending the Examples | with your API key |
 | `code/03_a_tagged_prompt_template.py` | A Tagged Prompt Template | yes |
-| `code/04_a_role_line_in_practice.py` | A Role Line in Practice | yes |
-| `code/05_reasoning_field_comes_first.py` | Reasoning Field Comes First | yes |
-| `code/06_read_the_label_hide_the_rest.py` | Read the Label, Hide the Rest | yes |
-| `code/07_one_classifier_call.py` | One Classifier Call | yes |
-| `code/08_five_votes_and_a_threshold.py` | Five Votes and a Threshold | yes |
+| `code/04_a_role_line_in_practice.py` | A Role Line in Practice | with your API key |
+| `code/05_reasoning_field_comes_first.py` | Reasoning Field Comes First | with your API key |
+| `code/06_read_the_label_hide_the_rest.py` | Read the Label, Hide the Rest | with your API key |
+| `code/07_one_classifier_call.py` | One Classifier Call | with your API key |
+| `code/08_five_votes_and_a_threshold.py` | Five Votes and a Threshold | with your API key |
 | `code/09_lab_vote_then_check_the_truth.py` | Vote, Then Check the Truth | yes |
 
 ## Follow-along lab
@@ -153,3 +153,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Tag a document and escape closing tags
 - [ ] Put a reasoning field before the label
 - [ ] Rerun the lab with your own labels
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 21 December 2026.** The video asks for the model's reasoning in its own JSON field. Newer Claude models can refuse a request to write out their reasoning. The code here asks for a short piece of evidence, which serves the same goal. Source: [1](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback/reference/categories).

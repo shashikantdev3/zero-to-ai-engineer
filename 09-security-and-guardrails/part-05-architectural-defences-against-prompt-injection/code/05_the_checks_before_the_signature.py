@@ -2,6 +2,8 @@
 Slide: The checks before the signature
 Run: python 05_the_checks_before_the_signature.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (APPROVERS, REVOKED, USED, canonical, ...),
+# so its functions stop with NameError when you call them on their own.
 def checks_pass(a, inc, plan, req):
     k = a.get("approver_key_id")
     if k not in APPROVERS or k in REVOKED:

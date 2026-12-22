@@ -3,7 +3,7 @@ Slide: Using the dependencies
 Run: python 03_using_the_dependencies.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# Note: this is a fragment from the slide. It uses names that are set up in the files before it, so on its own it stops with NameError.
 # --- repeated from 02_the_current_user_dependency.py so this file runs on its own ---
 from fastapi import HTTPException, Request
 from fastapi.security import (

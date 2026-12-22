@@ -22,11 +22,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_checkpointing_each_block.py` | Checkpointing each block | yes |
-| `code/02_autocast_with_a_grad_scaler.py` | Autocast with a grad scaler | yes |
-| `code/03_the_scaled_backward_step.py` | The scaled backward step | yes |
+| `code/01_checkpointing_each_block.py` | Checkpointing each block | after `pip install torch` |
+| `code/02_autocast_with_a_grad_scaler.py` | Autocast with a grad scaler | after `pip install torch` |
+| `code/03_the_scaled_backward_step.py` | The scaled backward step | after `pip install torch` |
 | `code/04_lab_size_training_memory_by_hand.py` | Size training memory by hand | yes |
-| `code/05_a_swiglu_block_in_pytorch.py` | A SwiGLU block in PyTorch | yes |
+| `code/05_a_swiglu_block_in_pytorch.py` | A SwiGLU block in PyTorch | after `pip install torch` |
 
 ## Follow-along lab
 

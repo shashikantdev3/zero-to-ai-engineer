@@ -2,6 +2,8 @@
 Slide: Validator part two: one SELECT
 Run: python 02_validator_part_two_one_select.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (exp, sqlglot),
+# so its functions stop with NameError when you call them on their own.
 def parse_one(sql: str):
     s = sqlglot.parse(sql, read="postgres")
     if len(s) != 1 or s[0] is None:

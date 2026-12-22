@@ -3,7 +3,9 @@ Slide: Backpressure: a bounded queue
 Run: python 05_backpressure_a_bounded_queue.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
+import asyncio
+
 from fastapi import HTTPException
 
 work_q = asyncio.Queue(maxsize=1_000)

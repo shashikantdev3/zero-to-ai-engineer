@@ -24,11 +24,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_two_gradients_one_wrong_prediction.py` | Two gradients, one wrong prediction | yes |
+| `code/01_two_gradients_one_wrong_prediction.py` | Two gradients, one wrong prediction | after `pip install numpy` |
 | `code/02_lab_gradients_across_three_logits.py` | Gradients across three logits | yes |
-| `code/03_triplet_margin_loss_in_pytorch.py` | Triplet margin loss in PyTorch | yes |
-| `code/04_linear_warmup_into_cosine_decay.py` | Linear warmup into cosine decay | yes |
-| `code/05_three_nan_debugging_tools.py` | Three NaN debugging tools | yes |
+| `code/03_triplet_margin_loss_in_pytorch.py` | Triplet margin loss in PyTorch | after `pip install torch` |
+| `code/04_linear_warmup_into_cosine_decay.py` | Linear warmup into cosine decay | after `pip install torch` |
+| `code/05_three_nan_debugging_tools.py` | Three NaN debugging tools | after `pip install torch` |
 
 ## Follow-along lab
 

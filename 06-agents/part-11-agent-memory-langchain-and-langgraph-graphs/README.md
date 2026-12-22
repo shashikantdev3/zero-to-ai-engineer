@@ -27,8 +27,8 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_proposal_queue_not_a_live_edit.py` | A proposal queue, not a live edit | yes |
-| `code/02_a_prompt_template.py` | A prompt template | after `pip install langchain_anthropic langchain-core` |
-| `code/03_pipe_it_into_a_chain.py` | Pipe it into a chain | after `pip install langchain_anthropic langchain-core` |
+| `code/02_a_prompt_template.py` | A prompt template | after `pip install langchain-anthropic langchain-core` |
+| `code/03_pipe_it_into_a_chain.py` | Pipe it into a chain | after `pip install langchain-anthropic langchain-core` |
 | `code/04_building_an_agent.py` | Building an agent | after `pip install langchain` |
 | `code/05_invoke_and_read_the_reply.py` | Invoke and read the reply | after `pip install langchain` |
 | `code/06_a_state_with_reducers.py` | A state with reducers | after `pip install langgraph` |

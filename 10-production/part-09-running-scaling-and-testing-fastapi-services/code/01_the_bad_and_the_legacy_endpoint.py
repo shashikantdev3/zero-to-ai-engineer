@@ -3,7 +3,7 @@ Slide: The bad and the legacy endpoint
 Run: python 01_the_bad_and_the_legacy_endpoint.py
 """
 # Needs: pip install fastapi requests
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 import asyncio, time
 import requests
 from fastapi import FastAPI

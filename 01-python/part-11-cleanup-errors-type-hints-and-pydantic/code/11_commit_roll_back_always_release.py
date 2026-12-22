@@ -3,6 +3,8 @@ Slide: Commit, Roll Back, Always Release
 Run: python 11_commit_roll_back_always_release.py
 """
 # --- repeated from 10_enter_cleans_up_its_own_mess.py so this file runs on its own ---
+# Note: this is a fragment from the slide. It uses names set up in the files before it (rollback_quietly),
+# so its functions stop with NameError when you call them on their own.
 class TxBase:
     def __init__(self, pool):
         self.pool = pool

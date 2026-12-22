@@ -28,7 +28,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/04_the_citation_checker.py` | The citation checker | yes |
 | `code/05_a_narrow_judge_prompt.py` | A narrow judge prompt | yes |
 | `code/06_parse_the_judges_reply.py` | Parse the judge's reply | yes |
-| `code/07_the_verify_loop.py` | The verify loop | yes |
+| `code/07_the_verify_loop.py` | The verify loop | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

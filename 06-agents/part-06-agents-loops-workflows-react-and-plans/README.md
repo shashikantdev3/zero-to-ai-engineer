@@ -26,12 +26,12 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_setup_the_client_and_one_tool.py` | Setup: the client and one tool | yes |
+| `code/01_setup_the_client_and_one_tool.py` | Setup: the client and one tool | with your API key |
 | `code/02_the_gate_code_decides.py` | The gate: code decides | yes |
-| `code/03_the_loop_itself.py` | The loop itself | yes |
+| `code/03_the_loop_itself.py` | The loop itself | with your API key |
 | `code/04_lab_lab_step_limit_and_loop_guard.py` | Lab: step limit and loop guard | yes |
-| `code/05_the_plan_as_a_typed_object.py` | The plan as a typed object | yes |
-| `code/06_validate_before_anything_runs.py` | Validate before anything runs | yes |
+| `code/05_the_plan_as_a_typed_object.py` | The plan as a typed object | after `pip install pydantic` |
+| `code/06_validate_before_anything_runs.py` | Validate before anything runs | after `pip install pydantic` |
 
 ## Follow-along lab
 
@@ -147,3 +147,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Add a budget stop to the lab
 - [ ] Mark workflow and agent parts of one system
 - [ ] Add one rule to validate_plan
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The loop in the video treats every reply without a tool call as a finished answer. A reply can also stop because it was refused or cut off. The code here checks for end_turn first. LangGraph's own create_react_agent is also deprecated now. Use create_agent from LangChain. Source: [1](https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback), [2](https://docs.langchain.com/oss/python/migrate/langgraph-v1).

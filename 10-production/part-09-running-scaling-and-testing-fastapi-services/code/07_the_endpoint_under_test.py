@@ -3,7 +3,7 @@ Slide: The endpoint under test
 Run: python 07_the_endpoint_under_test.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 06_app_setup_and_a_fake_model.py so this file runs on its own ---
 import json
 from fastapi import FastAPI, Depends

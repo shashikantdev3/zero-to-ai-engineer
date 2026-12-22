@@ -22,7 +22,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_rouge_on_a_correct_paraphrase.py` | ROUGE on a correct paraphrase | after `pip install rouge_score` |
+| `code/01_rouge_on_a_correct_paraphrase.py` | ROUGE on a correct paraphrase | after `pip install rouge-score` |
 | `code/02_hit_rate_at_k_in_code.py` | Hit rate at k in code | yes |
 | `code/03_recall_at_k_in_code.py` | Recall at k in code | yes |
 | `code/04_mrr_in_code.py` | MRR in code | yes |

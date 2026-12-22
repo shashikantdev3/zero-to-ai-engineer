@@ -25,7 +25,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_a_completion_rule_and_a_stopped_run.py` | A completion rule and a stopped run | yes |
 | `code/02_the_finish_function.py` | The finish function | yes |
 | `code/03_clearing_old_tool_results.py` | Clearing old tool results | yes |
-| `code/04_write_to_memory_then_compact.py` | Write to memory, then compact | yes |
+| `code/04_write_to_memory_then_compact.py` | Write to memory, then compact | no: a fragment of the slide, see the note |
 | `code/05_lab_overwrite_keys_and_append_keys.py` | Overwrite keys and append keys | yes |
 
 ## Follow-along lab

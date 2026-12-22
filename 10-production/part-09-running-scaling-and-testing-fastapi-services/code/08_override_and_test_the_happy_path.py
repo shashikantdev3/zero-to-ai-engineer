@@ -3,7 +3,7 @@ Slide: Override and test the happy path
 Run: python 08_override_and_test_the_happy_path.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# Note: this is a fragment from the slide. It uses names that are set up in the files before it, so on its own it stops with NameError.
 from fastapi.testclient import TestClient
 app.dependency_overrides[current_user] = (
     lambda: {"sub": "u1", "tid": "t1"})

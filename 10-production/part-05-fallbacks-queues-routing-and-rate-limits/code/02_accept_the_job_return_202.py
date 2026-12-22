@@ -3,7 +3,7 @@ Slide: Accept the Job, Return 202
 Run: python 02_accept_the_job_return_202.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 import uuid
 from fastapi import FastAPI, Response
 app = FastAPI()

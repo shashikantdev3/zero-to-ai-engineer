@@ -25,15 +25,15 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_parsing_the_date_form.py` | Parsing the date form | yes |
-| `code/02_reading_every_retry_after_form.py` | Reading every Retry-After form | yes |
-| `code/03_honour_the_header_add_jitter.py` | Honour the header, add jitter | yes |
+| `code/02_reading_every_retry_after_form.py` | Reading every Retry-After form | no: a fragment of the slide, see the note |
+| `code/03_honour_the_header_add_jitter.py` | Honour the header, add jitter | no: a fragment of the slide, see the note |
 | `code/04_one_record_per_call.py` | One record per call | yes |
 | `code/05_aggregate_cost_per_feature.py` | Aggregate cost per feature | yes |
-| `code/06_set_up_the_timer.py` | Set up the timer | yes |
+| `code/06_set_up_the_timer.py` | Set up the timer | with your API key |
 | `code/07_time_the_stream.py` | Time the stream | with your API key |
 | `code/08_compute_time_per_token.py` | Compute time per token | with your API key |
 | `code/09_lab_where_the_seconds_go.py` | Where the seconds go | yes |
-| `code/10_mean_versus_percentiles.py` | Mean versus percentiles | yes |
+| `code/10_mean_versus_percentiles.py` | Mean versus percentiles | after `pip install numpy` |
 
 ## Follow-along lab
 

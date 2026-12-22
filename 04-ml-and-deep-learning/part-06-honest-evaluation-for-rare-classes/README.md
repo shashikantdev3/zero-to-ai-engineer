@@ -24,13 +24,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_five_stratified_folds_in_code.py` | Five stratified folds, in code | yes |
-| `code/02_scores_spread_and_the_time_gap.py` | Scores, spread and the time gap | yes |
-| `code/03_split_first_then_resample.py` | Split first, then resample | yes |
-| `code/04_the_smote_pipeline.py` | The SMOTE pipeline | yes |
+| `code/01_five_stratified_folds_in_code.py` | Five stratified folds, in code | after `pip install scikit-learn` |
+| `code/02_scores_spread_and_the_time_gap.py` | Scores, spread and the time gap | after `pip install scikit-learn` |
+| `code/03_split_first_then_resample.py` | Split first, then resample | after `pip install imbalanced-learn scikit-learn` |
+| `code/04_the_smote_pipeline.py` | The SMOTE pipeline | after `pip install imbalanced-learn scikit-learn` |
 | `code/05_lab_watch_oversampling_leak_into_test.py` | Watch oversampling leak into test | yes |
-| `code/06_balanced_weights_in_code.py` | Balanced weights, in code | yes |
-| `code/07_the_scaler_sees_training_rows_only.py` | The scaler sees training rows only | yes |
+| `code/06_balanced_weights_in_code.py` | Balanced weights, in code | after `pip install scikit-learn` |
+| `code/07_the_scaler_sees_training_rows_only.py` | The scaler sees training rows only | after `pip install scikit-learn` |
 
 ## Follow-along lab
 

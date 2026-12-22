@@ -28,7 +28,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/04_finding_stale_and_orphaned_docs.py` | Finding stale and orphaned docs | yes |
 | `code/05_lab_hash_compare_label.py` | Hash, compare, label | yes |
 | `code/06_deepeval_style_the_setup.py` | DeepEval style: the setup | after `pip install deepeval` |
-| `code/07_deepeval_style_the_test.py` | DeepEval style: the test | yes |
+| `code/07_deepeval_style_the_test.py` | DeepEval style: the test | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

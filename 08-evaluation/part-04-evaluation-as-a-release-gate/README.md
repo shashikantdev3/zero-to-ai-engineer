@@ -27,7 +27,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/03_lab_spot_what_changed_between_runs.py` | Spot what changed between runs | yes |
 | `code/04_one_traces_signals.py` | One trace's signals | yes |
 | `code/05_shadow_mode_the_setup.py` | Shadow mode: the setup | yes |
-| `code/06_shadow_mode_the_handler.py` | Shadow mode: the handler | yes |
+| `code/06_shadow_mode_the_handler.py` | Shadow mode: the handler | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

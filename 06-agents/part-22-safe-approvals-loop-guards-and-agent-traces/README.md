@@ -23,11 +23,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_the_approval_message.py` | The approval message | yes |
-| `code/02_the_console_signs.py` | The console signs | yes |
-| `code/03_who_may_approve_this_plan.py` | Who may approve this plan? | yes |
-| `code/04_rebuild_the_message_then_verify.py` | Rebuild the message, then verify | yes |
-| `code/05_expiry_and_a_one_time_nonce.py` | Expiry and a one-time nonce | yes |
-| `code/06_tampered_valid_replayed.py` | Tampered, valid, replayed | yes |
+| `code/02_the_console_signs.py` | The console signs | after `pip install cryptography` |
+| `code/03_who_may_approve_this_plan.py` | Who may approve this plan? | after `pip install cryptography` |
+| `code/04_rebuild_the_message_then_verify.py` | Rebuild the message, then verify | no: a fragment of the slide, see the note |
+| `code/05_expiry_and_a_one_time_nonce.py` | Expiry and a one-time nonce | no: a fragment of the slide, see the note |
+| `code/06_tampered_valid_replayed.py` | Tampered, valid, replayed | after `pip install cryptography` |
 | `code/07_the_loop_guard_in_code.py` | The loop guard in code | yes |
 | `code/08_lab_why_timestamps_break_the_guard.py` | Why timestamps break the guard | yes |
 

@@ -24,9 +24,9 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_redaction_with_microsoft_presidio.py` | Redaction with Microsoft Presidio | after `pip install presidio_analyzer presidio_anonymizer` |
+| `code/01_redaction_with_microsoft_presidio.py` | Redaction with Microsoft Presidio | after `pip install presidio-analyzer presidio-anonymizer` |
 | `code/02_quote_checker_the_rules.py` | Quote checker: the rules | yes |
-| `code/03_quote_checker_the_check.py` | Quote checker: the check | yes |
+| `code/03_quote_checker_the_check.py` | Quote checker: the check | no: a fragment of the slide, see the note |
 | `code/04_per_category_config.py` | Per-category config | yes |
 | `code/05_lab_choose_a_threshold_by_cost.py` | Choose a threshold by cost | yes |
 | `code/06_logging_a_shadow_decision.py` | Logging a shadow decision | yes |

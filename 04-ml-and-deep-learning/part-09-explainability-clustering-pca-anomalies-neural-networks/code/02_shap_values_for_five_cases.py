@@ -4,6 +4,8 @@ Run: python 02_shap_values_for_five_cases.py
 """
 # Needs: pip install pandas shap
 # (not run while building this repo, because the package was not installed there)
+# Note: this is a fragment from the slide. It uses names set up in the files before it (X_tr, X_val, gb),
+# so its functions stop with NameError when you call them on their own.
 import pandas as pd
 import shap
 # third-party; check docs for your version

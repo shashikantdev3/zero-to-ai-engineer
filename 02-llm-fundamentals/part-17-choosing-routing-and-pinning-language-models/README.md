@@ -24,10 +24,10 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_router_setup_two_models.py` | Router Setup: Two Models | yes |
-| `code/02_the_route_function.py` | The Route Function | yes |
-| `code/03_fallback_on_failed_validation.py` | Fallback on Failed Validation | yes |
-| `code/04_pin_the_model_log_the_version.py` | Pin the Model, Log the Version | yes |
+| `code/01_router_setup_two_models.py` | Router Setup: Two Models | with your API key |
+| `code/02_the_route_function.py` | The Route Function | no: a fragment of the slide, see the note |
+| `code/03_fallback_on_failed_validation.py` | Fallback on Failed Validation | with your API key |
+| `code/04_pin_the_model_log_the_version.py` | Pin the Model, Log the Version | with your API key |
 | `code/05_lab_shape_passes_code_still_blocks.py` | Shape Passes, Code Still Blocks | yes |
 
 ## Follow-along lab

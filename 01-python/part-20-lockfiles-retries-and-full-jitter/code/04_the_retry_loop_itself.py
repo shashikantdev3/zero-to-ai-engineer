@@ -2,6 +2,8 @@
 Slide: The retry loop itself
 Run: python 04_the_retry_loop_itself.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (RetryableError, asyncio, attempt, next_delay),
+# so its functions stop with NameError when you call them on their own.
 async def retry(fn, dl, attempts=5):
     if attempts < 1:
         raise ValueError("attempts < 1")

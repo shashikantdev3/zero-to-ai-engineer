@@ -24,16 +24,16 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_the_invoice_shape_part_one.py` | The invoice shape, part one | yes |
-| `code/02_the_invoice_shape_part_two.py` | The invoice shape, part two | no: NameError, see the note in the file |
-| `code/03_retry_loop_part_one_setup.py` | Retry loop, part one: setup | yes |
-| `code/04_retry_loop_part_two_the_loop.py` | Retry loop, part two: the loop | yes |
-| `code/05_retry_loop_part_three_helpers.py` | Retry loop, part three: helpers | yes |
-| `code/06_stream_for_display_keep_a_buffer.py` | Stream for display, keep a buffer | no: NameError, see the note in the file |
-| `code/07_check_the_end_then_validate.py` | Check the end, then validate | no: NameError, see the note in the file |
+| `code/01_the_invoice_shape_part_one.py` | The invoice shape, part one | after `pip install pydantic` |
+| `code/02_the_invoice_shape_part_two.py` | The invoice shape, part two | no: a fragment of the slide, see the note |
+| `code/03_retry_loop_part_one_setup.py` | Retry loop, part one: setup | no: a fragment of the slide, see the note |
+| `code/04_retry_loop_part_two_the_loop.py` | Retry loop, part two: the loop | no: a fragment of the slide, see the note |
+| `code/05_retry_loop_part_three_helpers.py` | Retry loop, part three: helpers | no: a fragment of the slide, see the note |
+| `code/06_stream_for_display_keep_a_buffer.py` | Stream for display, keep a buffer | no: a fragment of the slide, see the note |
+| `code/07_check_the_end_then_validate.py` | Check the end, then validate | no: a fragment of the slide, see the note |
 | `code/08_truth_check_one_the_totals.py` | Truth check one: the totals | yes |
-| `code/09_truth_check_two_numbers_and_ids.py` | Truth check two: numbers and IDs | yes |
-| `code/10_truth_check_three_grounding.py` | Truth check three: grounding | yes |
+| `code/09_truth_check_two_numbers_and_ids.py` | Truth check two: numbers and IDs | no: a fragment of the slide, see the note |
+| `code/10_truth_check_three_grounding.py` | Truth check three: grounding | no: a fragment of the slide, see the note |
 | `code/11_lab_lab_value_boundary_totals.py` | Lab: value, boundary, totals | yes |
 
 ## Follow-along lab

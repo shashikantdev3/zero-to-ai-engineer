@@ -22,8 +22,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_feed_forward_network_in_numpy.py` | A feed-forward network in NumPy | yes |
-| `code/02_rmsnorm_and_a_pre_norm_block.py` | RMSNorm and a pre-norm block | yes |
+| `code/01_a_feed_forward_network_in_numpy.py` | A feed-forward network in NumPy | after `pip install numpy` |
+| `code/02_rmsnorm_and_a_pre_norm_block.py` | RMSNorm and a pre-norm block | after `pip install numpy` |
 | `code/03_kv_cache_maths_in_python.py` | KV cache maths in Python | yes |
 | `code/04_lab_lab_move_the_dials.py` | Lab: move the dials | yes |
 

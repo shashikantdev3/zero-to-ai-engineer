@@ -3,7 +3,7 @@ Slide: A stand-in model stream
 Run: python 04_a_stand_in_model_stream.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from fastapi import FastAPI, WebSocket
 from fastapi import WebSocketDisconnect
 app = FastAPI()

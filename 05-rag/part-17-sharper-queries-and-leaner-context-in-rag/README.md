@@ -29,14 +29,14 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_building_the_rewrite_prompt.py` | Building the rewrite prompt | yes |
-| `code/02_one_small_model_call.py` | One small model call | yes |
+| `code/02_one_small_model_call.py` | One small model call | with your API key |
 | `code/03_fusion_and_a_stand_in_search.py` | Fusion and a stand-in search | yes |
 | `code/04_running_the_phrasings_in_parallel.py` | Running the phrasings in parallel | yes |
-| `code/05_asking_for_a_hypothetical_passage.py` | Asking for a hypothetical passage | yes |
-| `code/06_searching_with_the_draft.py` | Searching with the draft | yes |
-| `code/07_a_schema_for_the_search_plan.py` | A schema for the search plan | yes |
-| `code/08_code_builds_the_user_filter.py` | Code builds the user filter | yes |
-| `code/09_permissions_added_by_code.py` | Permissions added by code | yes |
+| `code/05_asking_for_a_hypothetical_passage.py` | Asking for a hypothetical passage | with your API key |
+| `code/06_searching_with_the_draft.py` | Searching with the draft | with your API key |
+| `code/07_a_schema_for_the_search_plan.py` | A schema for the search plan | after `pip install pydantic` |
+| `code/08_code_builds_the_user_filter.py` | Code builds the user filter | after `pip install pydantic` |
+| `code/09_permissions_added_by_code.py` | Permissions added by code | after `pip install pydantic` |
 | `code/10_lab_a_toy_compressor_drops_a_rule.py` | A toy compressor drops a rule | yes |
 | `code/11_a_parent_store_and_child_hits.py` | A parent store and child hits | yes |
 | `code/12_from_children_to_parents.py` | From children to parents | yes |

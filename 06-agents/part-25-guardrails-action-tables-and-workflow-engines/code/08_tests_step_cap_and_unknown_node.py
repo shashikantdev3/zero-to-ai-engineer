@@ -2,6 +2,8 @@
 Slide: Tests: step cap and unknown node
 Run: python 08_tests_step_cap_and_unknown_node.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (StepLimit, UnknownNode, inc, pytest, ...),
+# so its functions stop with NameError when you call them on their own.
 def test_step_limit():
     # state changes each step, so no cycle
     edges = {"inc": lambda s: "inc"}

@@ -3,8 +3,10 @@ Slide: PUT to a client-chosen ID
 Run: python 07_put_to_a_client_chosen_id.py
 """
 # Needs: pip install fastapi pydantic
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 06_a_retry_safe_create_setup.py so this file runs on its own ---
+# Note: this is a fragment from the slide. It uses names set up in the files before it (repo),
+# so its functions stop with NameError when you call them on their own.
 from fastapi import FastAPI, Response, status
 from pydantic import BaseModel
 

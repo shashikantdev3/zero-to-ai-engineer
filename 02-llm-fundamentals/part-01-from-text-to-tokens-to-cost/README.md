@@ -26,11 +26,11 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 |---|---|---|
 | `code/01_a_toy_model_and_sampler.py` | A Toy Model and Sampler | yes |
 | `code/02_running_the_loop.py` | Running the Loop | yes |
-| `code/03_counting_tokens_with_the_api.py` | Counting Tokens With the API | yes |
+| `code/03_counting_tokens_with_the_api.py` | Counting Tokens With the API | with your API key |
 | `code/04_finding_the_top_pair.py` | Finding the Top Pair | yes |
 | `code/05_merging_the_pair.py` | Merging the Pair | yes |
 | `code/06_lab_lab_train_a_tiny_bpe.py` | Lab: Train a Tiny BPE | yes |
-| `code/07_measuring_characters_per_token.py` | Measuring Characters per Token | yes |
+| `code/07_measuring_characters_per_token.py` | Measuring Characters per Token | with your API key |
 
 ## Follow-along lab
 
@@ -134,3 +134,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Count tokens: a sentence versus a code
 - [ ] Run the BPE lab with your own words
 - [ ] Measure chars per token in two languages
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 22 December 2026.** The lab in the video misses a pair that comes twice in a row, as in banana. The code here joins both. The result for the four words in the video is the same.

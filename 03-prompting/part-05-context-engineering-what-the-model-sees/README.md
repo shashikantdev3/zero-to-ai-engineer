@@ -26,9 +26,9 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_context_builder.py` | A Context Builder | yes |
-| `code/02_counting_tokens.py` | Counting Tokens | yes |
-| `code/03_fitting_the_budget.py` | Fitting the Budget | yes |
+| `code/01_a_context_builder.py` | A Context Builder | no: a fragment of the slide, see the note |
+| `code/02_counting_tokens.py` | Counting Tokens | with your API key |
+| `code/03_fitting_the_budget.py` | Fitting the Budget | no: a fragment of the slide, see the note |
 | `code/04_lab_lab_trim_to_a_budget.py` | Lab: Trim to a Budget | yes |
 
 ## Follow-along lab

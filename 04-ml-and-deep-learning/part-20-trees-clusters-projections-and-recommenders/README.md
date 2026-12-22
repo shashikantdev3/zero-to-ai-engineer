@@ -24,8 +24,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_dbscan_labels_mixture_probabilities.py` | DBSCAN labels, mixture probabilities | yes |
-| `code/02_three_perplexities_one_honest_view.py` | Three perplexities, one honest view | yes |
+| `code/01_dbscan_labels_mixture_probabilities.py` | DBSCAN labels, mixture probabilities | after `pip install scikit-learn` |
+| `code/02_three_perplexities_one_honest_view.py` | Three perplexities, one honest view | after `pip install scikit-learn` |
 | `code/03_stage_one_helper_cosine_top_k.py` | Stage one helper: cosine top k | yes |
 | `code/04_retrieve_then_rank.py` | Retrieve, then rank | yes |
 | `code/05_lab_lab_the_cost_of_scanning_everything.py` | Lab: the cost of scanning everything | yes |

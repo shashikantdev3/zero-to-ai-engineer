@@ -24,7 +24,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_the_lua_script_part_one.py` | The Lua script, part one | yes |
 | `code/02_the_lua_script_part_two.py` | The Lua script, part two | yes |
-| `code/03_calling_the_script_from_python.py` | Calling the script from Python | after `pip install redis` |
+| `code/03_calling_the_script_from_python.py` | Calling the script from Python | no: a fragment of the slide, see the note |
 | `code/04_lab_simulate_lazy_refill_offline.py` | Simulate lazy refill offline | yes |
 | `code/05_setting_the_headers_in_fastapi.py` | Setting the headers in FastAPI | after `pip install fastapi` |
 | `code/06_the_request_and_response_models.py` | The request and response models | after `pip install fastapi pydantic` |

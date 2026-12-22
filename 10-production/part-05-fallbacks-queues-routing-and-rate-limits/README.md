@@ -24,7 +24,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_a_fallback_in_async_python.py` | A Fallback in Async Python | yes |
 | `code/02_accept_the_job_return_202.py` | Accept the Job, Return 202 | after `pip install fastapi` |
-| `code/03_the_status_endpoint.py` | The Status Endpoint | after `pip install fastapi` |
+| `code/03_the_status_endpoint.py` | The Status Endpoint | no: a fragment of the slide, see the note |
 | `code/04_a_router_in_plain_python.py` | A Router in Plain Python | yes |
 | `code/05_a_token_bucket_class.py` | A Token Bucket Class | yes |
 | `code/06_lab_watch_a_bucket_cap_a_burst.py` | Watch a Bucket Cap a Burst | yes |

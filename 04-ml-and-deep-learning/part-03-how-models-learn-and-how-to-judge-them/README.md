@@ -26,13 +26,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_gradient_descent_in_numpy.py` | Gradient Descent in NumPy | yes |
-| `code/02_setting_up_a_pytorch_run.py` | Setting Up a PyTorch Run | yes |
-| `code/03_the_mini_batch_training_loop.py` | The Mini-Batch Training Loop | yes |
-| `code/04_adamw_with_a_cosine_schedule.py` | AdamW With a Cosine Schedule | yes |
+| `code/01_gradient_descent_in_numpy.py` | Gradient Descent in NumPy | after `pip install numpy` |
+| `code/02_setting_up_a_pytorch_run.py` | Setting Up a PyTorch Run | after `pip install torch` |
+| `code/03_the_mini_batch_training_loop.py` | The Mini-Batch Training Loop | after `pip install torch` |
+| `code/04_adamw_with_a_cosine_schedule.py` | AdamW With a Cosine Schedule | after `pip install torch` |
 | `code/05_lab_three_learning_rates_one_loss.py` | Three Learning Rates, One Loss | yes |
-| `code/06_creating_an_adamw_optimiser.py` | Creating an AdamW Optimiser | yes |
-| `code/07_confusion_matrix_in_scikit_learn.py` | Confusion Matrix in scikit-learn | yes |
+| `code/06_creating_an_adamw_optimiser.py` | Creating an AdamW Optimiser | after `pip install torch` |
+| `code/07_confusion_matrix_in_scikit_learn.py` | Confusion Matrix in scikit-learn | after `pip install numpy scikit-learn` |
 
 ## Follow-along lab
 

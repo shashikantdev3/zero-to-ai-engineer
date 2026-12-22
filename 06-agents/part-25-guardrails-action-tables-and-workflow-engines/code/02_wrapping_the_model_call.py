@@ -2,6 +2,8 @@
 Slide: Wrapping the model call
 Run: python 02_wrapping_the_model_call.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (first_fail),
+# so its functions stop with NameError when you call them on their own.
 SAFE = ("I cannot share that. "
         "A person will follow up.")
 

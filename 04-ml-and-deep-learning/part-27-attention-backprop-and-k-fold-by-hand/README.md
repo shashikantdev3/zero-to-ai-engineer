@@ -24,14 +24,14 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_the_attention_function.py` | The attention function | yes |
-| `code/02_check_the_first_row.py` | Check the first row | yes |
-| `code/03_one_training_step_by_hand.py` | One training step by hand | yes |
-| `code/04_run_it_then_go_leaky.py` | Run it, then go leaky | yes |
-| `code/05_k_fold_index_generator.py` | k-fold index generator | yes |
+| `code/01_the_attention_function.py` | The attention function | after `pip install numpy` |
+| `code/02_check_the_first_row.py` | Check the first row | after `pip install numpy` |
+| `code/03_one_training_step_by_hand.py` | One training step by hand | after `pip install numpy` |
+| `code/04_run_it_then_go_leaky.py` | Run it, then go leaky | after `pip install numpy` |
+| `code/05_k_fold_index_generator.py` | k-fold index generator | after `pip install numpy` |
 | `code/06_lab_prove_every_row_is_validated.py` | Prove every row is validated | yes |
-| `code/07_a_tiny_model_to_debug.py` | A tiny model to debug | yes |
-| `code/08_overfit_ten_examples.py` | Overfit ten examples | yes |
+| `code/07_a_tiny_model_to_debug.py` | A tiny model to debug | after `pip install torch` |
+| `code/08_overfit_ten_examples.py` | Overfit ten examples | after `pip install torch` |
 
 ## Follow-along lab
 

@@ -24,12 +24,12 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_parametrize_a_retry_rule.py` | parametrize a retry rule | yes |
-| `code/02_a_fixture_with_monkeypatch.py` | A fixture with monkeypatch | yes |
+| `code/01_parametrize_a_retry_rule.py` | parametrize a retry rule | after `pip install pytest` |
+| `code/02_a_fixture_with_monkeypatch.py` | A fixture with monkeypatch | after `pip install pytest` |
 | `code/03_a_classifier_that_retries.py` | A classifier that retries | yes |
-| `code/04_testing_the_retry_path.py` | Testing the retry path | yes |
+| `code/04_testing_the_retry_path.py` | Testing the retry path | no: a fragment of the slide, see the note |
 | `code/05_lab_script_a_failure_then_a_success.py` | Script a failure, then a success | yes |
-| `code/06_a_property_chunking_loses_nothing.py` | A property: chunking loses nothing | yes |
+| `code/06_a_property_chunking_loses_nothing.py` | A property: chunking loses nothing | after `pip install hypothesis` |
 | `code/07_script_entry_versus_import.py` | Script entry versus import | yes |
 | `code/08_a_formatter_that_shows_the_id.py` | A formatter that shows the ID | yes |
 | `code/09_extra_fields_and_memory_snapshots.py` | Extra fields and memory snapshots | yes |

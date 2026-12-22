@@ -2,6 +2,7 @@
 Slide: Acquire, and why it is unfair
 Run: python 08_acquire_and_why_it_is_unfair.py
 """
+import asyncio
 class TokenBucket:  # continued
     async def acquire(self, cost=1.0):
         self._check(cost)

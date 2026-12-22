@@ -27,10 +27,10 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | `code/01_the_quarantined_call.py` | The quarantined call | with your API key |
 | `code/02_fill_the_value_at_execution.py` | Fill the value at execution | with your API key |
 | `code/03_lab_track_where_every_value_came_from.py` | Track where every value came from | yes |
-| `code/04_canonical_bytes_and_known_keys.py` | Canonical bytes and known keys | yes |
-| `code/05_the_checks_before_the_signature.py` | The checks before the signature | yes |
-| `code/06_verify_then_mark_as_used.py` | Verify, then mark as used | yes |
-| `code/07_sign_once_try_three_times.py` | Sign once, try three times | yes |
+| `code/04_canonical_bytes_and_known_keys.py` | Canonical bytes and known keys | after `pip install cryptography` |
+| `code/05_the_checks_before_the_signature.py` | The checks before the signature | no: a fragment of the slide, see the note |
+| `code/06_verify_then_mark_as_used.py` | Verify, then mark as used | no: a fragment of the slide, see the note |
+| `code/07_sign_once_try_three_times.py` | Sign once, try three times | after `pip install cryptography` |
 | `code/08_a_server_built_security_filter.py` | A server-built security filter | yes |
 
 ## Follow-along lab

@@ -26,8 +26,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_three_calls_with_their_own_ids.py` | Three calls with their own IDs | yes |
 | `code/03_run_together_answer_by_id.py` | Run together, answer by ID | yes |
 | `code/04_a_not_found_error_the_model_can_use.py` | A not-found error the model can use | yes |
-| `code/05_pydantic_checks_the_shape.py` | Pydantic checks the shape | yes |
-| `code/06_validate_then_check_the_owner.py` | Validate, then check the owner | yes |
+| `code/05_pydantic_checks_the_shape.py` | Pydantic checks the shape | after `pip install pydantic` |
+| `code/06_validate_then_check_the_owner.py` | Validate, then check the owner | no: a fragment of the slide, see the note |
 | `code/07_allowlist_the_host_for_urls.py` | Allowlist the host for URLs | yes |
 | `code/08_keep_paths_inside_a_base_folder.py` | Keep paths inside a base folder | yes |
 | `code/09_lab_three_attacks_three_refusals.py` | Three attacks, three refusals | yes |
@@ -128,3 +128,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Run three fake calls with asyncio gather
 - [ ] Validate refund arguments with Pydantic
 - [ ] Rerun the lab with a safe path
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The video says that parallel tool calls can weaken strict mode on OpenAI. The current docs limit this to fine-tuned models: when one of them makes several calls in one turn, strict mode is off for those calls. Source: [1](https://developers.openai.com/api/docs/guides/function-calling).

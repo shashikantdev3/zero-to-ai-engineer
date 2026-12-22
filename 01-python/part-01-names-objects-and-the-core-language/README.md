@@ -6,6 +6,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 ## What this part covers
 
+1. Python orchestrates, native code computes
+2. Names bound to objects
+3. How Python decides true or false
+4. Text, bytes, joins and slices
+5. Eager comprehensions, lazy generators
 
 ## Key takeaways
 
@@ -140,3 +145,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Hash (1, [2]) and read the error.
 - [ ] Write a default that keeps 0.0.
 - [ ] Loop over one generator twice.
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 15 December 2026.** The video says only immutable things can be dictionary keys. The exact rule is that a key must be hashable. A tuple that holds a list cannot be changed, yet it is not hashable. Source: [1](https://docs.python.org/3/reference/datamodel.html).

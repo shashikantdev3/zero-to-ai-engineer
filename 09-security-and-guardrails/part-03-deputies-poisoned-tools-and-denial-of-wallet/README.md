@@ -143,3 +143,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Check one tool call for a rights check
 - [ ] Try pip install --require-hashes on a lockfile
 - [ ] Walk the OWASP 2025 list against one app
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** The video does not mention the 2026 edition of the OWASP Top 10 for LLM applications, which is the current one. Prompt injection is still first, and excessive agency moved up to third. Name the edition when you quote a number. Source: [1](https://genai.owasp.org/top-10-for-llm-applications-2026/).

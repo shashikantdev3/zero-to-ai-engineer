@@ -25,10 +25,10 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_monthly_cost_function.py` | A monthly cost function | yes |
-| `code/02_count_tokens_before_sending.py` | Count tokens before sending | yes |
+| `code/02_count_tokens_before_sending.py` | Count tokens before sending | with your API key |
 | `code/03_keep_the_newest_turns_that_fit.py` | Keep the newest turns that fit | with your API key |
 | `code/04_lab_watch_history_get_billed_again.py` | Watch history get billed again | yes |
-| `code/05_mark_the_static_prefix.py` | Mark the static prefix | yes |
+| `code/05_mark_the_static_prefix.py` | Mark the static prefix | with your API key |
 | `code/06_read_the_real_hit_rate.py` | Read the real hit rate | with your API key |
 | `code/07_a_cache_key_per_tenant.py` | A cache key per tenant | yes |
 | `code/08_look_up_with_a_strict_threshold.py` | Look up with a strict threshold | yes |

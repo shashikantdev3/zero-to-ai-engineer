@@ -26,7 +26,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_a_pairwise_judge_prompt.py` | A pairwise judge prompt | yes |
 | `code/03_pairwise_judging_in_both_orders.py` | Pairwise judging in both orders | yes |
 | `code/04_lab_catch_a_position_biased_judge.py` | Catch a position-biased judge | yes |
-| `code/05_kappa_and_failure_catch_rate.py` | Kappa and failure catch rate | yes |
+| `code/05_kappa_and_failure_catch_rate.py` | Kappa and failure catch rate | after `pip install scikit-learn` |
 
 ## Follow-along lab
 

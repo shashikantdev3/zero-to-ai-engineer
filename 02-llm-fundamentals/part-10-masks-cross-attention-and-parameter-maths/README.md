@@ -22,11 +22,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_combining_causal_and_padding_masks.py` | Combining causal and padding masks | yes |
+| `code/01_combining_causal_and_padding_masks.py` | Combining causal and padding masks | after `pip install numpy` |
 | `code/02_lab_softmax_with_and_without_masks.py` | Softmax with and without masks | yes |
-| `code/03_cross_attention_in_numpy.py` | Cross-attention in NumPy | yes |
+| `code/03_cross_attention_in_numpy.py` | Cross-attention in NumPy | after `pip install numpy` |
 | `code/04_counting_a_llama_3_8b_style_layer.py` | Counting a Llama 3 8B style layer | yes |
-| `code/05_swiglu_in_a_few_lines.py` | SwiGLU in a few lines | yes |
+| `code/05_swiglu_in_a_few_lines.py` | SwiGLU in a few lines | after `pip install numpy` |
 
 ## Follow-along lab
 

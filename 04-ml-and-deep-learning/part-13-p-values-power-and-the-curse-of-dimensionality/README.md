@@ -22,10 +22,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_welchs_t_test_on_latency.py` | Welch's t-test on latency | yes |
+| `code/01_welchs_t_test_on_latency.py` | Welch's t-test on latency | after `pip install numpy scipy` |
 | `code/02_lab_watch_intervals_catch_the_true_mean.py` | Watch intervals catch the true mean | yes |
-| `code/03_sample_size_before_the_experiment.py` | Sample size before the experiment | yes |
-| `code/04_watch_the_distance_ratio_climb.py` | Watch the distance ratio climb | yes |
+| `code/03_sample_size_before_the_experiment.py` | Sample size before the experiment | after `pip install statsmodels` |
+| `code/04_watch_the_distance_ratio_climb.py` | Watch the distance ratio climb | after `pip install numpy` |
 
 ## Follow-along lab
 

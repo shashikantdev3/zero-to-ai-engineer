@@ -24,11 +24,11 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_the_group_advantage_in_code.py` | The Group Advantage in Code | yes |
-| `code/02_a_pushback_eval_the_helper.py` | A Pushback Eval: The Helper | yes |
-| `code/03_a_pushback_eval_the_flip.py` | A Pushback Eval: The Flip | yes |
-| `code/04_measuring_time_to_first_token.py` | Measuring Time to First Token | yes |
-| `code/05_time_per_output_token.py` | Time per Output Token | yes |
+| `code/01_the_group_advantage_in_code.py` | The Group Advantage in Code | after `pip install numpy` |
+| `code/02_a_pushback_eval_the_helper.py` | A Pushback Eval: The Helper | with your API key |
+| `code/03_a_pushback_eval_the_flip.py` | A Pushback Eval: The Flip | with your API key |
+| `code/04_measuring_time_to_first_token.py` | Measuring Time to First Token | with your API key |
+| `code/05_time_per_output_token.py` | Time per Output Token | with your API key |
 | `code/06_lab_a_latency_budget_in_python.py` | A Latency Budget in Python | yes |
 
 ## Follow-along lab

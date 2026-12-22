@@ -24,8 +24,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_checking_the_softmax_gradient.py` | Checking the Softmax Gradient | yes |
-| `code/02_perplexity_in_three_lines.py` | Perplexity in Three Lines | yes |
+| `code/01_checking_the_softmax_gradient.py` | Checking the Softmax Gradient | after `pip install numpy` |
+| `code/02_perplexity_in_three_lines.py` | Perplexity in Three Lines | after `pip install numpy` |
 | `code/03_lab_perplexity_by_hand.py` | Perplexity by Hand | yes |
 
 ## Follow-along lab

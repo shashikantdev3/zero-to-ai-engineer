@@ -2,7 +2,7 @@
 Slide: Checking the scope claim
 Run: python 02_checking_the_scope_claim.py
 """
-# Needs: pip install jwt
+# Needs: pip install PyJWT   (the import name is jwt, but the package is PyJWT)
 # --- repeated from 01_validating_the_token_with_pyjwt.py so this file runs on its own ---
 import jwt  # PyJWT
 

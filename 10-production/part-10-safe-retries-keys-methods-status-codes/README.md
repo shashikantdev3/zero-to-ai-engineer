@@ -21,13 +21,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_hashing_the_payload.py` | Hashing the payload | yes |
-| `code/02_claiming_the_key.py` | Claiming the key | yes |
-| `code/03_handling_a_repeated_key.py` | Handling a repeated key | after `pip install fastapi` |
-| `code/04_doing_the_work_once.py` | Doing the work once | yes |
+| `code/02_claiming_the_key.py` | Claiming the key | no: a fragment of the slide, see the note |
+| `code/03_handling_a_repeated_key.py` | Handling a repeated key | no: a fragment of the slide, see the note |
+| `code/04_doing_the_work_once.py` | Doing the work once | no: a fragment of the slide, see the note |
 | `code/05_lab_build_a_tiny_key_store.py` | Build a tiny key store | yes |
 | `code/06_a_retry_safe_create_setup.py` | A retry-safe create: setup | after `pip install fastapi pydantic` |
-| `code/07_put_to_a_client_chosen_id.py` | PUT to a client-chosen ID | after `pip install fastapi pydantic` |
-| `code/08_one_answer_missing_or_forbidden.py` | One answer: missing or forbidden | after `pip install fastapi` |
+| `code/07_put_to_a_client_chosen_id.py` | PUT to a client-chosen ID | no: a fragment of the slide, see the note |
+| `code/08_one_answer_missing_or_forbidden.py` | One answer: missing or forbidden | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 
@@ -108,3 +108,10 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] List your POST routes and their retry story.
 - [ ] Find any GET route that changes data.
 - [ ] Confirm bad input returns 422, not 500.
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 15 December 2026.** The video says PATCH is never idempotent. HTTP does not promise that it is, but a PATCH that sets a fixed value has the same effect when it is repeated. Source: [1](https://www.rfc-editor.org/info/rfc9110/).
+- **Correction, 21 December 2026.** The code in the video frees the key after any error, also after a timeout. The ticket may already exist by then, so a retry could create a second one. The code here frees the key only after a clear refusal, and looks for the ticket before it creates one. Source: [1](https://docs.stripe.com/api/idempotent_requests).

@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_prompt_that_writes_test_cases.py` | A prompt that writes test cases | yes |
-| `code/02_grouped_split_with_scikit_learn.py` | Grouped split with scikit-learn | yes |
+| `code/02_grouped_split_with_scikit_learn.py` | Grouped split with scikit-learn | after `pip install scikit-learn` |
 | `code/03_lab_see_a_leaky_split.py` | See a leaky split | yes |
 | `code/04_a_code_grader_for_a_total.py` | A code grader for a total | yes |
 | `code/05_the_grader_has_its_own_tests.py` | The grader has its own tests | yes |

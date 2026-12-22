@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_rescoring_options_in_azure_ai_search.py` | Rescoring Options in Azure AI Search | yes |
-| `code/02_index_the_filter_field.py` | Index the Filter Field | after `pip install qdrant_client` |
+| `code/02_index_the_filter_field.py` | Index the Filter Field | after `pip install qdrant-client` |
 | `code/03_hit_rate_at_k.py` | Hit Rate at K | yes |
 | `code/04_measure_both_stages.py` | Measure Both Stages | yes |
 | `code/05_lab_the_tenant_planning_check.py` | The Tenant Planning Check | yes |

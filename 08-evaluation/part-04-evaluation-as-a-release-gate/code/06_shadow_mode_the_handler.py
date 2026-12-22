@@ -2,6 +2,8 @@
 Slide: Shadow mode: the handler
 Run: python 06_shadow_mode_the_handler.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (_tasks, asyncio, candidate, current, ...),
+# so its functions stop with NameError when you call them on their own.
 async def shadow(req):
     try:
         job = candidate(req)

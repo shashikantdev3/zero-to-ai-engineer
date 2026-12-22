@@ -20,8 +20,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_validating_the_token_with_pyjwt.py` | Validating the token with PyJWT | yes |
-| `code/02_checking_the_scope_claim.py` | Checking the scope claim | yes |
+| `code/01_validating_the_token_with_pyjwt.py` | Validating the token with PyJWT | after `pip install PyJWT` |
+| `code/02_checking_the_scope_claim.py` | Checking the scope claim | after `pip install PyJWT` |
 | `code/03_lab_reject_the_wrong_audience.py` | Reject the wrong audience | yes |
 | `code/04_a_read_only_tool_with_fastmcp.py` | A read-only tool with FastMCP | after `pip install mcp` |
 | `code/05_a_tool_that_only_requests.py` | A tool that only requests | after `pip install mcp` |
@@ -108,3 +108,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Write the five token checks from memory
 - [ ] Write one tool docstring like a prompt
 - [ ] List three actions that need a human
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 15 December 2026.** In the 2026-07-28 revision of MCP, Dynamic Client Registration is deprecated in favour of Client ID Metadata Documents. Version 2 of the Python SDK also renamed FastMCP to MCPServer, so run the code here with pip install "mcp<2". The main rule of the lesson has not changed: accept only tokens issued for your server. Source: [1](https://modelcontextprotocol.io/specification/2026-07-28/deprecated), [2](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server).

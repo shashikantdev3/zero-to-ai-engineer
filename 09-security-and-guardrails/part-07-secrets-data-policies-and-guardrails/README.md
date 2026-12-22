@@ -27,8 +27,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_scanning_a_repo_with_gitleaks.py` | Scanning a repo with gitleaks | yes |
 | `code/02_guard_stand_ins.py` | Guard stand-ins | yes |
 | `code/03_the_handle_function.py` | The handle function | yes |
-| `code/04_setting_up_content_safety.py` | Setting up Content Safety | after `pip install azure-identity` |
-| `code/05_reading_the_severity_scores.py` | Reading the severity scores | after `pip install azure-identity` |
+| `code/04_setting_up_content_safety.py` | Setting up Content Safety | after `pip install azure-identity azure-ai-contentsafety` |
+| `code/05_reading_the_severity_scores.py` | Reading the severity scores | after `pip install azure-identity azure-ai-contentsafety` |
 | `code/06_lab_a_blocklist_meets_a_paraphrase.py` | A blocklist meets a paraphrase | yes |
 
 ## Follow-along lab

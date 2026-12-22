@@ -26,8 +26,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_diff_serving_against_training.py` | Diff serving against training | yes |
 | `code/02_lab_catch_skew_in_a_few_lines.py` | Catch skew in a few lines | yes |
-| `code/03_train_a_domain_classifier.py` | Train a domain classifier | yes |
-| `code/04_turn_odds_into_weights.py` | Turn odds into weights | yes |
+| `code/03_train_a_domain_classifier.py` | Train a domain classifier | after `pip install numpy scikit-learn` |
+| `code/04_turn_odds_into_weights.py` | Turn odds into weights | after `pip install numpy scikit-learn` |
 
 ## Follow-along lab
 

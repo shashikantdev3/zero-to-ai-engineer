@@ -22,7 +22,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_product_quantisation_in_faiss.py` | Product quantisation in Faiss | yes |
+| `code/01_product_quantisation_in_faiss.py` | Product quantisation in Faiss | after `pip install faiss-cpu` |
 | `code/02_a_prefilter_in_azure_ai_search.py` | A prefilter in Azure AI Search | yes |
 | `code/03_lab_watch_postfilter_run_dry.py` | Watch postfilter run dry | yes |
 | `code/04_the_table_and_its_index.py` | The table and its index | yes |

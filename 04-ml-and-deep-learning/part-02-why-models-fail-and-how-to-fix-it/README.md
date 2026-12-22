@@ -24,11 +24,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_l1_and_l2_in_scikit_learn.py` | L1 and L2 in scikit-learn | yes |
-| `code/02_dropout_in_pytorch.py` | Dropout in PyTorch | yes |
-| `code/03_early_stopping_in_lightgbm.py` | Early stopping in LightGBM | yes |
-| `code/04_the_scikit_learn_version.py` | The scikit-learn version | yes |
-| `code/05_weighted_cross_entropy_in_pytorch.py` | Weighted cross-entropy in PyTorch | yes |
+| `code/01_l1_and_l2_in_scikit_learn.py` | L1 and L2 in scikit-learn | after `pip install scikit-learn` |
+| `code/02_dropout_in_pytorch.py` | Dropout in PyTorch | after `pip install torch` |
+| `code/03_early_stopping_in_lightgbm.py` | Early stopping in LightGBM | after `pip install lightgbm numpy` |
+| `code/04_the_scikit_learn_version.py` | The scikit-learn version | after `pip install lightgbm numpy scikit-learn` |
+| `code/05_weighted_cross_entropy_in_pytorch.py` | Weighted cross-entropy in PyTorch | after `pip install torch` |
 | `code/06_lab_feel_the_loss_in_plain_python.py` | Feel the loss in plain Python | yes |
 
 ## Follow-along lab

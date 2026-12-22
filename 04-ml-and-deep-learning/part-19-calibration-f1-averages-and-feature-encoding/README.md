@@ -24,13 +24,13 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_isotonic_calibration_in_scikit_learn.py` | Isotonic calibration in scikit-learn | yes |
-| `code/02_temperature_scaling_in_pytorch.py` | Temperature scaling in PyTorch | yes |
-| `code/03_three_averages_from_one_metric.py` | Three averages from one metric | yes |
-| `code/04_encoding_the_hour_in_pandas.py` | Encoding the hour in pandas | yes |
+| `code/01_isotonic_calibration_in_scikit_learn.py` | Isotonic calibration in scikit-learn | after `pip install numpy scikit-learn` |
+| `code/02_temperature_scaling_in_pytorch.py` | Temperature scaling in PyTorch | after `pip install torch` |
+| `code/03_three_averages_from_one_metric.py` | Three averages from one metric | after `pip install scikit-learn` |
+| `code/04_encoding_the_hour_in_pandas.py` | Encoding the hour in pandas | after `pip install numpy pandas` |
 | `code/05_lab_clock_distances_in_pure_python.py` | Clock distances in pure Python | yes |
-| `code/06_median_fill_plus_a_was_missing_flag.py` | Median fill plus a was-missing flag | yes |
-| `code/07_targetencoder_in_scikit_learn.py` | TargetEncoder in scikit-learn | yes |
+| `code/06_median_fill_plus_a_was_missing_flag.py` | Median fill plus a was-missing flag | after `pip install numpy scikit-learn` |
+| `code/07_targetencoder_in_scikit_learn.py` | TargetEncoder in scikit-learn | after `pip install pandas scikit-learn` |
 
 ## Follow-along lab
 

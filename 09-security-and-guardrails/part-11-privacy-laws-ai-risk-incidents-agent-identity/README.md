@@ -147,3 +147,10 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Map five controls to the four functions
 - [ ] Write a one-page incident plan
 - [ ] Add grants and review date to the lab
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 15 December 2026.** The video names the NIST document as AI 601. The correct number is NIST AI 600-1. Source: [1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+- **Update, 15 December 2026.** Most duties of India's DPDP Act are not in force yet. The rules were notified in November 2025 with a phased start, and the main duties for companies begin 18 months later, in May 2027. Check the exact day in the official notification. Source: [1](https://pib.gov.in/PressReleasePage.aspx?PRID=2190655).

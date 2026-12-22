@@ -26,15 +26,15 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_a_past_only_average.py` | A Past-Only Average | yes |
-| `code/02_no_missing_values_no_infinity.py` | No Missing Values, No Infinity | yes |
-| `code/03_fit_on_train_apply_everywhere.py` | Fit on Train, Apply Everywhere | yes |
-| `code/04_a_pipeline_to_tune.py` | A Pipeline to Tune | yes |
-| `code/05_random_search_with_time_splits.py` | Random Search with Time Splits | yes |
-| `code/06_plain_versus_ridge.py` | Plain Versus Ridge | yes |
-| `code/07_data_for_a_classifier.py` | Data for a Classifier | yes |
-| `code/08_balanced_weights_then_calibrate.py` | Balanced Weights, Then Calibrate | yes |
-| `code/09_scaled_k_nn_in_a_pipeline.py` | Scaled k-NN in a Pipeline | yes |
+| `code/01_a_past_only_average.py` | A Past-Only Average | after `pip install numpy pandas` |
+| `code/02_no_missing_values_no_infinity.py` | No Missing Values, No Infinity | after `pip install numpy pandas` |
+| `code/03_fit_on_train_apply_everywhere.py` | Fit on Train, Apply Everywhere | after `pip install numpy scikit-learn` |
+| `code/04_a_pipeline_to_tune.py` | A Pipeline to Tune | after `pip install scikit-learn` |
+| `code/05_random_search_with_time_splits.py` | Random Search with Time Splits | after `pip install scipy scikit-learn` |
+| `code/06_plain_versus_ridge.py` | Plain Versus Ridge | after `pip install numpy scikit-learn` |
+| `code/07_data_for_a_classifier.py` | Data for a Classifier | after `pip install scikit-learn` |
+| `code/08_balanced_weights_then_calibrate.py` | Balanced Weights, Then Calibrate | after `pip install scikit-learn` |
+| `code/09_scaled_k_nn_in_a_pipeline.py` | Scaled k-NN in a Pipeline | after `pip install scikit-learn` |
 | `code/10_lab_unscaled_neighbours_mislead.py` | Unscaled Neighbours Mislead | yes |
 
 ## Follow-along lab

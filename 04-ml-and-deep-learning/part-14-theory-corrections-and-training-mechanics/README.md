@@ -24,10 +24,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_score_train_data_in_eval_mode.py` | Score train data in eval mode | yes |
-| `code/02_soft_thresholding_in_numpy.py` | Soft-thresholding in NumPy | yes |
+| `code/01_score_train_data_in_eval_mode.py` | Score train data in eval mode | after `pip install torch` |
+| `code/02_soft_thresholding_in_numpy.py` | Soft-thresholding in NumPy | after `pip install numpy scikit-learn` |
 | `code/03_lab_count_the_exact_zeros.py` | Count the exact zeros | yes |
-| `code/04_label_smoothing_in_pytorch.py` | Label smoothing in PyTorch | yes |
+| `code/04_label_smoothing_in_pytorch.py` | Label smoothing in PyTorch | after `pip install torch` |
 
 ## Follow-along lab
 

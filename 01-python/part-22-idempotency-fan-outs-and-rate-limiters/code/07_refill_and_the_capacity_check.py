@@ -2,6 +2,7 @@
 Slide: Refill and the capacity check
 Run: python 07_refill_and_the_capacity_check.py
 """
+import time
 class TokenBucket:  # continued
     def _refill(self):
         now = time.monotonic()

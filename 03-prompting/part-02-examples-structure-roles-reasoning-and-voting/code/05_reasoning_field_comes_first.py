@@ -2,15 +2,16 @@
 Slide: Reasoning Field Comes First
 Run: python 05_reasoning_field_comes_first.py
 """
+# Corrected after the video. The part README says what changed and why.
 import json, anthropic
 client = anthropic.Anthropic()
 LABELS = ["access", "hardware", "software",
           "network", "other"]
-# reasoning first: generated first
+# evidence first: generated first
 schema = {"type": "object",
     "properties": {
-        "reasoning": {"type": "string"},
+        "evidence": {"type": "string"},
         "category": {"type": "string",
                      "enum": LABELS}},
-    "required": ["reasoning", "category"],
+    "required": ["evidence", "category"],
     "additionalProperties": False}

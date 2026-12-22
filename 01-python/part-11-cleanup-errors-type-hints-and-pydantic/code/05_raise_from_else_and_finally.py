@@ -2,6 +2,8 @@
 Slide: raise from, else and finally
 Run: python 05_raise_from_else_and_finally.py
 """
+# Note: this is a fragment from the slide. It uses names set up in the files before it (BadRequest, Retryable),
+# so its functions stop with NameError when you call them on their own.
 def parse(status: int, body: str) -> str:
     try:
         if status == 429:

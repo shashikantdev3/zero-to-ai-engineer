@@ -28,10 +28,10 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 | `code/02_resolving_the_users_groups.py` | Resolving the User's Groups | yes |
 | `code/03_building_the_deny_by_default_filter.py` | Building the Deny-by-Default Filter | yes |
 | `code/04_lab_trim_a_tiny_index_yourself.py` | Trim a Tiny Index Yourself | yes |
-| `code/05_preparing_the_context_prompt.py` | Preparing the Context Prompt | yes |
-| `code/06_one_text_for_both_indexes.py` | One Text for Both Indexes | yes |
-| `code/07_splitting_the_question.py` | Splitting the Question | yes |
-| `code/08_retrieve_each_then_compare.py` | Retrieve Each, Then Compare | yes |
+| `code/05_preparing_the_context_prompt.py` | Preparing the Context Prompt | with your API key |
+| `code/06_one_text_for_both_indexes.py` | One Text for Both Indexes | with your API key |
+| `code/07_splitting_the_question.py` | Splitting the Question | with your API key |
+| `code/08_retrieve_each_then_compare.py` | Retrieve Each, Then Compare | with your API key |
 
 ## Follow-along lab
 

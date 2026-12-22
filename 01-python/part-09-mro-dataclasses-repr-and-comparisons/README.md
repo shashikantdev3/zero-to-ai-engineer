@@ -32,7 +32,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/06_equality_that_steps_aside.py` | Equality that steps aside | yes |
 | `code/07_sorting_with_total_ordering.py` | Sorting with total_ordering | yes |
 | `code/08_typeddict_namedtuple_dataclass.py` | TypedDict, NamedTuple, dataclass | yes |
-| `code/09_pydantic_at_the_boundary.py` | Pydantic at the boundary | yes |
+| `code/09_pydantic_at_the_boundary.py` | Pydantic at the boundary | after `pip install pydantic` |
 
 ## Follow-along lab
 

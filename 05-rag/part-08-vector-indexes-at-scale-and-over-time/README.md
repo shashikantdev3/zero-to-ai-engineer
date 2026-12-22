@@ -23,11 +23,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_pg_diskann_in_azure_postgresql.py` | pg_diskann in Azure PostgreSQL | yes |
-| `code/02_a_scheduled_recall_check.py` | A scheduled recall check | yes |
+| `code/02_a_scheduled_recall_check.py` | A scheduled recall check | no: a fragment of the slide, see the note |
 | `code/03_running_the_check.py` | Running the check | yes |
 | `code/04_timing_a_full_rebuild.py` | Timing a full rebuild | yes |
-| `code/05_exact_baseline_and_recall.py` | Exact baseline and recall | yes |
-| `code/06_compare_at_equal_recall.py` | Compare at equal recall | yes |
+| `code/05_exact_baseline_and_recall.py` | Exact baseline and recall | after `pip install numpy` |
+| `code/06_compare_at_equal_recall.py` | Compare at equal recall | no: a fragment of the slide, see the note |
 | `code/07_lab_equal_recall_changes_the_winner.py` | Equal recall changes the winner | yes |
 
 ## Follow-along lab

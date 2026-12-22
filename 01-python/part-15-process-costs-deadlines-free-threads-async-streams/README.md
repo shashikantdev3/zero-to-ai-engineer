@@ -24,14 +24,14 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_send_paths_batch_with_chunksize.py` | Send Paths, Batch With Chunksize | no: FileNotFoundError, see the note in the file |
-| `code/02_a_batch_deadline_part_one.py` | A Batch Deadline, Part One | yes |
+| `code/01_send_paths_batch_with_chunksize.py` | Send Paths, Batch With Chunksize | needs your own input files |
+| `code/02_a_batch_deadline_part_one.py` | A Batch Deadline, Part One | no: a fragment of the slide, see the note |
 | `code/03_a_batch_deadline_part_two.py` | A Batch Deadline, Part Two | yes |
 | `code/04_lab_watch_a_deadline_split_a_batch.py` | Watch a Deadline Split a Batch | yes |
 | `code/05_is_the_gil_on_right_now.py` | Is the GIL On Right Now? | yes |
-| `code/06_the_client_in_async_with.py` | The Client in Async With | yes |
+| `code/06_the_client_in_async_with.py` | The Client in Async With | after `pip install httpx` |
 | `code/07_streaming_lines_one_by_one.py` | Streaming Lines One by One | yes |
-| `code/08_stop_early_clean_up_now.py` | Stop Early, Clean Up Now | yes |
+| `code/08_stop_early_clean_up_now.py` | Stop Early, Clean Up Now | no: a fragment of the slide, see the note |
 
 ## Follow-along lab
 

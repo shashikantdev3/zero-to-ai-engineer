@@ -23,8 +23,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_hashing_one_entry.py` | Hashing one entry | yes |
-| `code/02_appending_to_the_ledger.py` | Appending to the ledger | yes |
-| `code/03_verifying_the_whole_chain.py` | Verifying the whole chain | yes |
+| `code/02_appending_to_the_ledger.py` | Appending to the ledger | no: a fragment of the slide, see the note |
+| `code/03_verifying_the_whole_chain.py` | Verifying the whole chain | no: a fragment of the slide, see the note |
 | `code/04_lab_catch_an_edit_in_a_hash_chain.py` | Catch an edit in a hash chain | yes |
 | `code/05_scoring_a_trajectory.py` | Scoring a trajectory | yes |
 | `code/06_full_and_partial_credit.py` | Full and partial credit | yes |

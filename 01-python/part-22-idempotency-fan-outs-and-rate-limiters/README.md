@@ -21,8 +21,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_a_deterministic_key.py` | A deterministic key | yes |
-| `code/02_one_attempt_with_the_key.py` | One attempt, with the key | yes |
-| `code/03_same_key_on_every_retry.py` | Same key on every retry | yes |
+| `code/02_one_attempt_with_the_key.py` | One attempt, with the key | no: a fragment of the slide, see the note |
+| `code/03_same_key_on_every_retry.py` | Same key on every retry | no: a fragment of the slide, see the note |
 | `code/04_fan_out_with_limits.py` | Fan out with limits | yes |
 | `code/05_split_successes_from_failures.py` | Split successes from failures | yes |
 | `code/06_the_token_buckets_state.py` | The token bucket's state | yes |

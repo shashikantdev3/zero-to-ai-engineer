@@ -25,7 +25,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_cleaning_history_after_rotation.py` | Cleaning history after rotation | yes |
 | `code/02_re_add_origin_then_force_push.py` | Re-add origin, then force push | yes |
 | `code/03_the_code_under_test.py` | The code under test | yes |
-| `code/04_asserting_the_call.py` | Asserting the call | yes |
+| `code/04_asserting_the_call.py` | Asserting the call | no: a fragment of the slide, see the note |
 | `code/05_a_filter_stamps_the_correlation_id.py` | A filter stamps the correlation id | yes |
 | `code/06_lazy_formatting_and_log_exception.py` | Lazy formatting and log.exception | yes |
 | `code/07_lab_prove_lazy_formatting_yourself.py` | Prove lazy formatting yourself | yes |

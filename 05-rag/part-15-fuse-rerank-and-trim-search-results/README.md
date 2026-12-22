@@ -28,7 +28,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/02_lab_third_in_both_versus_first_in_one.py` | Third in both versus first in one | yes |
 | `code/03_reranking_with_a_cross_encoder.py` | Reranking with a cross-encoder | after `pip install sentence-transformers` |
 | `code/04_the_code_pattern_and_catalogue.py` | The code pattern and catalogue | yes |
-| `code/05_normalise_and_validate_codes.py` | Normalise and validate codes | yes |
+| `code/05_normalise_and_validate_codes.py` | Normalise and validate codes | no: a fragment of the slide, see the note |
 | `code/06_testing_the_normaliser.py` | Testing the normaliser | yes |
 | `code/07_two_retrieval_metrics.py` | Two retrieval metrics | yes |
 | `code/08_compare_variants_on_a_golden_set.py` | Compare variants on a golden set | yes |

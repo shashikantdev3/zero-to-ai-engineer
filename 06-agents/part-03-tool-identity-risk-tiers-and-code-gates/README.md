@@ -23,7 +23,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_build_the_confidential_client.py` | Build the confidential client | after `pip install msal` |
 | `code/02_exchange_the_token_on_behalf_of.py` | Exchange the token on behalf of | after `pip install msal` |
 | `code/03_allowed_tools_and_real_records.py` | Allowed tools and real records | yes |
-| `code/04_the_gate_function.py` | The gate function | yes |
+| `code/04_the_gate_function.py` | The gate function | no: a fragment of the slide, see the note |
 | `code/05_lab_type_a_tiny_code_gate.py` | Type a tiny code gate | yes |
 
 ## Follow-along lab

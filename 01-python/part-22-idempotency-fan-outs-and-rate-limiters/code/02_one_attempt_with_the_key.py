@@ -3,6 +3,8 @@ Slide: One attempt, with the key
 Run: python 02_one_attempt_with_the_key.py
 """
 # Needs: pip install httpx
+# Note: this is a fragment from the slide. It uses names set up in the files before it (RETRYABLE_STATUS, RetryableError),
+# so its functions stop with NameError when you call them on their own.
 import httpx
 async def attempt(client, payload, key):
     try:

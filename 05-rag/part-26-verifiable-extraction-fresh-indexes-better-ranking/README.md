@@ -27,8 +27,8 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | `code/01_keep_the_page_and_polygon.py` | Keep the page and polygon | yes |
 | `code/02_a_change_detection_policy.py` | A change detection policy | yes |
 | `code/03_add_a_deletion_detection_policy.py` | Add a deletion detection policy | yes |
-| `code/04_redundancy_closest_to_anything_picked.py` | Redundancy: closest to anything picked | yes |
-| `code/05_the_mmr_loop.py` | The MMR loop | yes |
+| `code/04_redundancy_closest_to_anything_picked.py` | Redundancy: closest to anything picked | after `pip install numpy` |
+| `code/05_the_mmr_loop.py` | The MMR loop | no: a fragment of the slide, see the note |
 | `code/06_lab_watch_lambda_change_the_pick.py` | Watch lambda change the pick | yes |
 | `code/07_training_triples_with_hard_negatives.py` | Training triples with hard negatives | after `pip install sentence-transformers` |
 | `code/08_train_with_in_batch_negatives.py` | Train with in-batch negatives | after `pip install sentence-transformers torch` |

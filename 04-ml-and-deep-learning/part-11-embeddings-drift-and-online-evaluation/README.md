@@ -20,10 +20,10 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_an_embedding_layer_in_pytorch.py` | An embedding layer in PyTorch | yes |
+| `code/01_an_embedding_layer_in_pytorch.py` | An embedding layer in PyTorch | after `pip install torch` |
 | `code/02_lab_cosine_similarity_by_hand.py` | Cosine similarity by hand | yes |
-| `code/03_psi_counting_the_bins.py` | PSI: counting the bins | yes |
-| `code/04_psi_the_score_itself.py` | PSI: the score itself | yes |
+| `code/03_psi_counting_the_bins.py` | PSI: counting the bins | after `pip install numpy` |
+| `code/04_psi_the_score_itself.py` | PSI: the score itself | after `pip install numpy` |
 
 ## Follow-along lab
 

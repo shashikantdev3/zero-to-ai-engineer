@@ -3,7 +3,7 @@ Slide: The request and response models
 Run: python 06_the_request_and_response_models.py
 """
 # Needs: pip install fastapi pydantic
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 from fastapi import Depends, FastAPI, Query
 from pydantic import BaseModel, Field
 

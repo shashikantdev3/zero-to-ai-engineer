@@ -53,6 +53,8 @@ Each part ends with a one-line recap of every idea and a short homework checklis
 zero-to-ai-engineer/
 ├── README.md            you are here
 ├── SETUP.md             Python setup, API keys, and the same call on OpenAI or Gemini
+├── requirements.txt     packages for the files that need more than Python
+├── tools/               check_examples.py: runs every example that needs only Python
 ├── FREE_TOOLS.md        free websites to try the ideas without an API key
 ├── 00-roadmap/          the study map: chapters in order, outcomes, company-tagged questions
 ├── 01-python/           one folder per chapter
@@ -64,7 +66,7 @@ zero-to-ai-engineer/
 └── ...
 ```
 
-Every code file was run when its folder was built. If a file needs a package, a key or your own input files, a note at the top says so.
+Most code files were run when their folder was built, and `tools/check_examples.py` runs every one that needs only Python. If a file needs a package, a key or your own input files, a note at the top says so.
 
 ## The road map
 
@@ -112,6 +114,25 @@ cd zero-to-ai-engineer/01-python
 ```
 
 You need Python 3.12 or newer. Setup steps are in [SETUP.md](SETUP.md).
+
+## Check that the examples run
+
+```bash
+python tools/check_examples.py            # every file that needs only Python
+python tools/check_examples.py 05-rag     # one chapter
+```
+
+It runs each file in the `code/` folders that needs only Python itself, and lists the packages the others need. On 22 December 2026: 633 files ran, 0 failed, 71 are fragments of a slide or stop on purpose, and 336 need a package. GitHub runs the same check on every push. A fragment says so in a `# Note:` line at its top, and a file that uses a name it never defines, without such a note, counts as failed. 56 of the package files were also run once with fastapi, pydantic, pytest and sqlglot installed.
+
+To run the rest, install the packages: `pip install -r requirements.txt` covers the core chapters, and [requirements-extra.txt](requirements-extra.txt) lists the heavier ones. Each file names what it needs in a `# Needs:` line.
+
+## Corrections
+
+Some videos have a mistake or are out of date. The video stays as it was recorded, the code here is corrected, and the part's README says what changed and why under "Changes after the video".
+
+## Your first project
+
+When you have done the RAG chapter, build a finished project from the start: the [policy bot](https://devwithdata.com/projects/policy-bot). It answers from policy pages with a quote that code has checked, says "not in the policy" when nothing fits, and is scored on 40 questions written apart from the code. You can run it in your browser, then build it in eight steps. Its code is in the [42-day challenge repo](https://github.com/shashikantdev3/ai-engineer-42-days-challenge/tree/main/projects/p2-policy-bot-rag).
 
 ## No API key? No problem
 

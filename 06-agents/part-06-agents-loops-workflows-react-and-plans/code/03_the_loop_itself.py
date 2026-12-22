@@ -2,6 +2,7 @@
 Slide: The loop itself
 Run: python 03_the_loop_itself.py
 """
+# Corrected after the video. The part README says what changed and why.
 # Needs: pip install anthropic
 # --- repeated from 01_setup_the_client_and_one_tool.py, 02_the_gate_code_decides.py so this file runs on its own ---
 import anthropic
@@ -36,8 +37,10 @@ def run_agent(goal, max_steps=8):
     for _ in range(max_steps):
         r = ask(msgs)
         msgs += [turn("assistant", r.content)]
-        if r.stop_reason != "tool_use":
+        if r.stop_reason == "end_turn":
             return r.content[0].text
+        if r.stop_reason != "tool_use":
+            return f"Stopped: {r.stop_reason}"
         calls = [b for b in r.content
                  if b.type == "tool_use"]
         msgs += [turn("user", handle(calls))]

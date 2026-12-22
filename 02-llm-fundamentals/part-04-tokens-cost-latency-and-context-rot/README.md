@@ -26,9 +26,9 @@ Some files here call a model. They need `pip install anthropic` and your key in 
 |---|---|---|
 | `code/01_a_worked_cost_estimate.py` | A worked cost estimate | yes |
 | `code/02_lab_a_latency_budget_in_python.py` | A latency budget in Python | yes |
-| `code/03_streaming_with_the_anthropic_sdk.py` | Streaming with the Anthropic SDK | yes |
+| `code/03_streaming_with_the_anthropic_sdk.py` | Streaming with the Anthropic SDK | with your API key |
 | `code/04_sweep_length_and_position.py` | Sweep length and position | yes |
-| `code/05_fail_closed_on_overflow.py` | Fail closed on overflow | yes |
+| `code/05_fail_closed_on_overflow.py` | Fail closed on overflow | with your API key |
 
 ## Follow-along lab
 
@@ -126,3 +126,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Price one feature with the cost formula
 - [ ] Add retries, loops and reasoning tokens
 - [ ] Rerun the latency lab with your numbers
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Update, 22 December 2026.** The video sets the context limit to 200,000 tokens. The current models used in this series accept 1,000,000 tokens, so `05_fail_closed_on_overflow.py` now uses `MAX_CONTEXT = 1_000_000`. Check the limit of the model you use in its documentation, and keep the fail-closed check either way.

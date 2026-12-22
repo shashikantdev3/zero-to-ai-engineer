@@ -24,11 +24,11 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 
 | File | From the slide | Runs as is |
 |---|---|---|
-| `code/01_exact_top_k_in_numpy.py` | Exact top k in NumPy | yes |
+| `code/01_exact_top_k_in_numpy.py` | Exact top k in NumPy | after `pip install numpy` |
 | `code/02_recall_at_k_in_four_lines.py` | Recall at k in four lines | yes |
 | `code/03_lab_measure_a_shortcuts_recall.py` | Measure a shortcut's recall | yes |
 | `code/04_an_hnsw_vector_profile.py` | An HNSW vector profile | yes |
-| `code/05_an_ivf_index_in_faiss.py` | An IVF index in Faiss | yes |
+| `code/05_an_ivf_index_in_faiss.py` | An IVF index in Faiss | after `pip install faiss-cpu numpy` |
 
 ## Follow-along lab
 

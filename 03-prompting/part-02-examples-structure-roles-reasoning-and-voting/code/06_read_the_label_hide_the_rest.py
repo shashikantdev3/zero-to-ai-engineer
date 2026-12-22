@@ -2,18 +2,19 @@
 Slide: Read the Label, Hide the Rest
 Run: python 06_read_the_label_hide_the_rest.py
 """
+# Corrected after the video. The part README says what changed and why.
 # --- repeated from 05_reasoning_field_comes_first.py so this file runs on its own ---
 import json, anthropic
 client = anthropic.Anthropic()
 LABELS = ["access", "hardware", "software",
           "network", "other"]
-# reasoning first: generated first
+# evidence first: generated first
 schema = {"type": "object",
     "properties": {
-        "reasoning": {"type": "string"},
+        "evidence": {"type": "string"},
         "category": {"type": "string",
                      "enum": LABELS}},
-    "required": ["reasoning", "category"],
+    "required": ["evidence", "category"],
     "additionalProperties": False}
 
 # --- this slide ---
@@ -26,6 +27,6 @@ resp = client.messages.create(
     messages=[{"role": "user",
                "content": "VPN drops often"}])
 out = json.loads(resp.content[0].text)
-# redact reasoning before logging
+# redact evidence before logging
 # never show it to users
 print(out["category"])

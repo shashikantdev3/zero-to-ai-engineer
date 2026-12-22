@@ -25,7 +25,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 | File | From the slide | Runs as is |
 |---|---|---|
 | `code/01_fingerprint_the_tool_definitions.py` | Fingerprint the tool definitions | yes |
-| `code/02_block_when_definitions_change.py` | Block when definitions change | no: PermissionError, see the note in the file |
+| `code/02_block_when_definitions_change.py` | Block when definitions change | stops on purpose, see the note |
 | `code/03_lab_detect_a_rug_pull_offline.py` | Detect a rug pull offline | yes |
 
 ## Follow-along lab

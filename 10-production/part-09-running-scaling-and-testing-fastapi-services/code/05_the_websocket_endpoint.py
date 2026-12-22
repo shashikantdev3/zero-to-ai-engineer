@@ -3,7 +3,7 @@ Slide: The WebSocket endpoint
 Run: python 05_the_websocket_endpoint.py
 """
 # Needs: pip install fastapi
-# (not run while building this repo, because the package was not installed there)
+# (checked on 22 December 2026: it runs once the package is installed)
 # --- repeated from 04_a_stand_in_model_stream.py so this file runs on its own ---
 from fastapi import FastAPI, WebSocket
 from fastapi import WebSocketDisconnect

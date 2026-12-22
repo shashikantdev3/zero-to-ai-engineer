@@ -24,7 +24,7 @@ Open `lesson.html` in a browser for the same lesson as a click-through page (Bac
 |---|---|---|
 | `code/01_two_golden_cases_in_python.py` | Two golden cases in Python | yes |
 | `code/02_redact_the_query_first.py` | Redact the query first | yes |
-| `code/03_save_the_regression_case.py` | Save the regression case | yes |
+| `code/03_save_the_regression_case.py` | Save the regression case | no: a fragment of the slide, see the note |
 | `code/04_lab_lab_redact_before_you_save.py` | Lab: redact before you save | yes |
 | `code/05_counting_failure_labels.py` | Counting failure labels | yes |
 
@@ -124,3 +124,9 @@ Answer before you open the answer. In the video, comment your answer with the ti
 - [ ] Collect ten real questions with outcomes
 - [ ] Add one case that must be refused
 - [ ] Label five failures and count them
+
+## Changes after the video
+
+The video stays as it was recorded. Where it is wrong or out of date, this list says so. Where it is about code, the code in this folder is already corrected.
+
+- **Correction, 21 December 2026.** The video says to start with 50 to 200 cases. Twenty to 50 is enough to begin, and you grow from there.
